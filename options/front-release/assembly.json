@@ -1,0 +1,5784 @@
+[
+  {
+    "name": "Frame_PostFrontLeft",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_PostFrontLeft.brep",
+    "instance": "Frame_PostFrontLeft",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_PostRearLeft",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_PostRearLeft.brep",
+    "instance": "Frame_PostRearLeft",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_PostFrontRight",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_PostFrontRight.brep",
+    "instance": "Frame_PostFrontRight",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_PostRearRight",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_PostRearRight.brep",
+    "instance": "Frame_PostRearRight",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_WidthBottomFront",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_WidthBottomFront.brep",
+    "instance": "Frame_WidthBottomFront",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_WidthBottomRear",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_WidthBottomRear.brep",
+    "instance": "Frame_WidthBottomRear",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_DepthBottomLeft",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_DepthBottomLeft.brep",
+    "instance": "Frame_DepthBottomLeft",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_DepthBottomRight",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_DepthBottomRight.brep",
+    "instance": "Frame_DepthBottomRight",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_WidthTopFront",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_WidthTopFront.brep",
+    "instance": "Frame_WidthTopFront",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_WidthTopRear",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_WidthTopRear.brep",
+    "instance": "Frame_WidthTopRear",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_DepthTopLeft",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_DepthTopLeft.brep",
+    "instance": "Frame_DepthTopLeft",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_DepthTopRight",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_DepthTopRight.brep",
+    "instance": "Frame_DepthTopRight",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_CornerBottomFrontLeft",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_CornerBottomFrontLeft.brep",
+    "instance": "Frame_CornerBottomFrontLeft",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_CornerBottomRearLeft",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_CornerBottomRearLeft.brep",
+    "instance": "Frame_CornerBottomRearLeft",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_CornerBottomFrontRight",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_CornerBottomFrontRight.brep",
+    "instance": "Frame_CornerBottomFrontRight",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_CornerBottomRearRight",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_CornerBottomRearRight.brep",
+    "instance": "Frame_CornerBottomRearRight",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_CornerTopFrontLeft",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_CornerTopFrontLeft.brep",
+    "instance": "Frame_CornerTopFrontLeft",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_CornerTopRearLeft",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_CornerTopRearLeft.brep",
+    "instance": "Frame_CornerTopRearLeft",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_CornerTopFrontRight",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_CornerTopFrontRight.brep",
+    "instance": "Frame_CornerTopFrontRight",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Frame_CornerTopRearRight",
+    "group": "Frame",
+    "color": [
+      0.45,
+      0.51,
+      0.56
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/Frame_CornerTopRearRight.brep",
+    "instance": "Frame_CornerTopRearRight",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "RearSwitch_SwitchLeftX",
+    "group": "RearSwitch",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "network-SwitchLeftX",
+    "master": "source/print-masters/network-SwitchLeftX.brep",
+    "placement": {
+      "translation": [
+        216.4,
+        200.0,
+        375.475
+      ],
+      "quaternion": [
+        0.7071067811865476,
+        -4.329780281177467e-17,
+        -0.7071067811865475,
+        -4.329780281177466e-17
+      ]
+    },
+    "instance": "RearSwitch_SwitchLeftX",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "RearSwitch_SwitchRightX",
+    "group": "RearSwitch",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "network-SwitchRightX",
+    "master": "source/print-masters/network-SwitchRightX.brep",
+    "placement": {
+      "translation": [
+        49.599999999999994,
+        200.00000000000003,
+        375.475
+      ],
+      "quaternion": [
+        0.7071067811865476,
+        -4.329780281177467e-17,
+        -0.7071067811865475,
+        -4.329780281177466e-17
+      ]
+    },
+    "instance": "RearSwitch_SwitchRightX",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "RearSwitch_SwitchBottomX",
+    "group": "RearSwitch",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "network-SwitchBottomX",
+    "master": "source/print-masters/network-SwitchBottomX.brep",
+    "placement": {
+      "translation": [
+        216.4,
+        200.0,
+        342.175
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        1.0,
+        6.123233995736766e-17
+      ]
+    },
+    "instance": "RearSwitch_SwitchBottomX",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "RearSwitch_SwitchTopX",
+    "group": "RearSwitch",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "network-SwitchTopX",
+    "master": "source/print-masters/network-SwitchTopX.brep",
+    "placement": {
+      "translation": [
+        216.4,
+        200.0,
+        375.475
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        1.0,
+        6.123233995736766e-17
+      ]
+    },
+    "instance": "RearSwitch_SwitchTopX",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "RearSwitch_SwitchRearPortal",
+    "group": "RearSwitch",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "network-SwitchRearPortal",
+    "master": "source/print-masters/network-SwitchRearPortal.brep",
+    "placement": {
+      "translation": [
+        216.39999999999998,
+        102.00000000000001,
+        378.975
+      ],
+      "quaternion": [
+        -4.329780281177466e-17,
+        -0.7071067811865475,
+        0.7071067811865476,
+        4.329780281177467e-17
+      ]
+    },
+    "instance": "RearSwitch_SwitchRearPortal",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "RearSwitch_SwitchRetainer",
+    "group": "RearSwitch",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "network-SwitchRetainer",
+    "master": "source/print-masters/network-SwitchRetainer.brep",
+    "placement": {
+      "translation": [
+        216.0,
+        207.00000000000003,
+        381.925
+      ],
+      "quaternion": [
+        -4.329780281177466e-17,
+        -0.7071067811865475,
+        0.7071067811865476,
+        4.329780281177467e-17
+      ]
+    },
+    "instance": "RearSwitch_SwitchRetainer",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "RearSwitch_SwitchFacade",
+    "group": "RearSwitch",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "network-SwitchFacade",
+    "master": "source/print-masters/network-SwitchFacade.brep",
+    "placement": {
+      "translation": [
+        258.0,
+        207.0,
+        382.55
+      ],
+      "quaternion": [
+        -4.329780281177466e-17,
+        -0.7071067811865475,
+        0.7071067811865476,
+        4.329780281177467e-17
+      ]
+    },
+    "instance": "RearSwitch_SwitchFacade",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_SharedFacade",
+    "group": "FrontNetwork",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "network-SharedFacade",
+    "master": "source/print-masters/network-SharedFacade.brep",
+    "placement": {
+      "translation": [
+        0.0,
+        -7.000000000027793,
+        382.55
+      ],
+      "quaternion": [
+        -0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "FrontNetwork_SharedFacade",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_JetReferenceHolder",
+    "group": "FrontNetwork",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "network-JetReferenceHolder",
+    "master": "source/print-masters/network-JetReferenceHolder.brep",
+    "placement": {
+      "translation": [
+        166.11359083769528,
+        -1.2582994728455493e-10,
+        381.2021402707477
+      ],
+      "quaternion": [
+        -0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "FrontNetwork_JetReferenceHolder",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_RouterVentedCartridge",
+    "group": "FrontNetwork",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "network-RouterVentedCartridge",
+    "master": "source/print-masters/network-RouterVentedCartridge.brep",
+    "placement": {
+      "translation": [
+        25.4,
+        -7.000000000000011,
+        381.925
+      ],
+      "quaternion": [
+        -0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "FrontNetwork_RouterVentedCartridge",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_RouterRearCurve",
+    "group": "FrontNetwork",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "network-RouterRearCurve",
+    "master": "source/print-masters/network-RouterRearCurve.brep",
+    "placement": {
+      "translation": [
+        57.499999999999986,
+        49.0,
+        378.16349317409095
+      ],
+      "quaternion": [
+        0.0,
+        -0.7071067811865476,
+        0.0,
+        -0.7071067811865475
+      ]
+    },
+    "instance": "FrontNetwork_RouterRearCurve",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "RearSwitch_SwitchEnvelope",
+    "group": "RearSwitch",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": false,
+    "geometry": "source/geometry/RearSwitch_SwitchEnvelope.brep",
+    "instance": "RearSwitch_SwitchEnvelope",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "RearSwitch_SwitchCageHardware",
+    "group": "RearSwitch",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": false,
+    "geometry": "source/geometry/RearSwitch_SwitchCageHardware.brep",
+    "instance": "RearSwitch_SwitchCageHardware",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_JetHardware8",
+    "group": "FrontNetwork",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/FrontNetwork_JetHardware8.brep",
+    "instance": "FrontNetwork_JetHardware8",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_JetHardware9",
+    "group": "FrontNetwork",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/FrontNetwork_JetHardware9.brep",
+    "instance": "FrontNetwork_JetHardware9",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_JetHardware10",
+    "group": "FrontNetwork",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/FrontNetwork_JetHardware10.brep",
+    "instance": "FrontNetwork_JetHardware10",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_JetHardware11",
+    "group": "FrontNetwork",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/FrontNetwork_JetHardware11.brep",
+    "instance": "FrontNetwork_JetHardware11",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_JetHardware12",
+    "group": "FrontNetwork",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/FrontNetwork_JetHardware12.brep",
+    "instance": "FrontNetwork_JetHardware12",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_JetHardware13",
+    "group": "FrontNetwork",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/FrontNetwork_JetHardware13.brep",
+    "instance": "FrontNetwork_JetHardware13",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_RouterCurveHardware",
+    "group": "FrontNetwork",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/FrontNetwork_RouterCurveHardware.brep",
+    "instance": "FrontNetwork_RouterCurveHardware",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_JetDevice0",
+    "group": "FrontNetwork",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/FrontNetwork_JetDevice0.brep",
+    "instance": "FrontNetwork_JetDevice0",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_JetDevice1",
+    "group": "FrontNetwork",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/FrontNetwork_JetDevice1.brep",
+    "instance": "FrontNetwork_JetDevice1",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_JetDevice2",
+    "group": "FrontNetwork",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/FrontNetwork_JetDevice2.brep",
+    "instance": "FrontNetwork_JetDevice2",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_JetDevice3",
+    "group": "FrontNetwork",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/FrontNetwork_JetDevice3.brep",
+    "instance": "FrontNetwork_JetDevice3",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_JetDevice4",
+    "group": "FrontNetwork",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/FrontNetwork_JetDevice4.brep",
+    "instance": "FrontNetwork_JetDevice4",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_JetDevice7",
+    "group": "FrontNetwork",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/FrontNetwork_JetDevice7.brep",
+    "instance": "FrontNetwork_JetDevice7",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_JetDevice101",
+    "group": "FrontNetwork",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/FrontNetwork_JetDevice101.brep",
+    "instance": "FrontNetwork_JetDevice101",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_JetDevice210",
+    "group": "FrontNetwork",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/FrontNetwork_JetDevice210.brep",
+    "instance": "FrontNetwork_JetDevice210",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_JetDevice312",
+    "group": "FrontNetwork",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/FrontNetwork_JetDevice312.brep",
+    "instance": "FrontNetwork_JetDevice312",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "FrontNetwork_JetDevice347",
+    "group": "FrontNetwork",
+    "color": [
+      0.55,
+      0.6,
+      0.65
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/FrontNetwork_JetDevice347.brep",
+    "instance": "FrontNetwork_JetDevice347",
+    "z_offset_mm": 0
+  },
+  {
+    "name": "Module1_BaseShoe",
+    "group": "Module1",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-BaseShoe",
+    "master": "source/print-masters/shared-BaseShoe.brep",
+    "placement": {
+      "translation": [
+        28.399999999999995,
+        -4.0,
+        190.2875
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Lower_Module1_BaseShoe",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module1_ClosureBolt1",
+    "group": "Module1",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_ClosureBolt1.brep",
+    "instance": "Lower_Module1_ClosureBolt1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module1_ClosureBolt2",
+    "group": "Module1",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_ClosureBolt2.brep",
+    "instance": "Lower_Module1_ClosureBolt2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module1_ClosureBolt3",
+    "group": "Module1",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_ClosureBolt3.brep",
+    "instance": "Lower_Module1_ClosureBolt3",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module1_ClosureBolt4",
+    "group": "Module1",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_ClosureBolt4.brep",
+    "instance": "Lower_Module1_ClosureBolt4",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module1_ClosureNut1",
+    "group": "Module1",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_ClosureNut1.brep",
+    "instance": "Lower_Module1_ClosureNut1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module1_ClosureNut2",
+    "group": "Module1",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_ClosureNut2.brep",
+    "instance": "Lower_Module1_ClosureNut2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module1_ClosureNut3",
+    "group": "Module1",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_ClosureNut3.brep",
+    "instance": "Lower_Module1_ClosureNut3",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module1_ClosureNut4",
+    "group": "Module1",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_ClosureNut4.brep",
+    "instance": "Lower_Module1_ClosureNut4",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module1_MacReference",
+    "group": "Module1",
+    "color": [
+      0.77,
+      0.8,
+      0.83
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_MacReference.brep",
+    "instance": "Lower_Module1_MacReference",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module1_RetainingFrame",
+    "group": "Module1",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-RetainingFrame",
+    "master": "source/print-masters/shared-RetainingFrame.brep",
+    "placement": {
+      "translation": [
+        89.60000000000002,
+        131.0,
+        190.28750000000002
+      ],
+      "quaternion": [
+        -0.7071067811865476,
+        4.329780281177466e-17,
+        0.7071067811865475,
+        4.329780281177467e-17
+      ]
+    },
+    "instance": "Lower_Module1_RetainingFrame",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module2_BaseShoe",
+    "group": "Module2",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-BaseShoe",
+    "master": "source/print-masters/shared-BaseShoe.brep",
+    "placement": {
+      "translation": [
+        98.4,
+        -4.0,
+        190.2875
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Lower_Module2_BaseShoe",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module2_ClosureBolt1",
+    "group": "Module2",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_ClosureBolt1.brep",
+    "instance": "Lower_Module2_ClosureBolt1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module2_ClosureBolt2",
+    "group": "Module2",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_ClosureBolt2.brep",
+    "instance": "Lower_Module2_ClosureBolt2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module2_ClosureBolt3",
+    "group": "Module2",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_ClosureBolt3.brep",
+    "instance": "Lower_Module2_ClosureBolt3",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module2_ClosureBolt4",
+    "group": "Module2",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_ClosureBolt4.brep",
+    "instance": "Lower_Module2_ClosureBolt4",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module2_ClosureNut1",
+    "group": "Module2",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_ClosureNut1.brep",
+    "instance": "Lower_Module2_ClosureNut1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module2_ClosureNut2",
+    "group": "Module2",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_ClosureNut2.brep",
+    "instance": "Lower_Module2_ClosureNut2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module2_ClosureNut3",
+    "group": "Module2",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_ClosureNut3.brep",
+    "instance": "Lower_Module2_ClosureNut3",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module2_ClosureNut4",
+    "group": "Module2",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_ClosureNut4.brep",
+    "instance": "Lower_Module2_ClosureNut4",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module2_MacReference",
+    "group": "Module2",
+    "color": [
+      0.77,
+      0.8,
+      0.83
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_MacReference.brep",
+    "instance": "Lower_Module2_MacReference",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module2_RetainingFrame",
+    "group": "Module2",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-RetainingFrame",
+    "master": "source/print-masters/shared-RetainingFrame.brep",
+    "placement": {
+      "translation": [
+        159.60000000000002,
+        131.0,
+        190.28750000000002
+      ],
+      "quaternion": [
+        -0.7071067811865476,
+        4.329780281177466e-17,
+        0.7071067811865475,
+        4.329780281177467e-17
+      ]
+    },
+    "instance": "Lower_Module2_RetainingFrame",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module3_BaseShoe",
+    "group": "Module3",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-BaseShoe",
+    "master": "source/print-masters/shared-BaseShoe.brep",
+    "placement": {
+      "translation": [
+        168.4,
+        -4.0,
+        190.2875
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Lower_Module3_BaseShoe",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module3_ClosureBolt1",
+    "group": "Module3",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_ClosureBolt1.brep",
+    "instance": "Lower_Module3_ClosureBolt1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module3_ClosureBolt2",
+    "group": "Module3",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_ClosureBolt2.brep",
+    "instance": "Lower_Module3_ClosureBolt2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module3_ClosureBolt3",
+    "group": "Module3",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_ClosureBolt3.brep",
+    "instance": "Lower_Module3_ClosureBolt3",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module3_ClosureBolt4",
+    "group": "Module3",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_ClosureBolt4.brep",
+    "instance": "Lower_Module3_ClosureBolt4",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module3_ClosureNut1",
+    "group": "Module3",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_ClosureNut1.brep",
+    "instance": "Lower_Module3_ClosureNut1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module3_ClosureNut2",
+    "group": "Module3",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_ClosureNut2.brep",
+    "instance": "Lower_Module3_ClosureNut2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module3_ClosureNut3",
+    "group": "Module3",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_ClosureNut3.brep",
+    "instance": "Lower_Module3_ClosureNut3",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module3_ClosureNut4",
+    "group": "Module3",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_ClosureNut4.brep",
+    "instance": "Lower_Module3_ClosureNut4",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module3_MacReference",
+    "group": "Module3",
+    "color": [
+      0.77,
+      0.8,
+      0.83
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_MacReference.brep",
+    "instance": "Lower_Module3_MacReference",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module3_RetainingFrame",
+    "group": "Module3",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-RetainingFrame",
+    "master": "source/print-masters/shared-RetainingFrame.brep",
+    "placement": {
+      "translation": [
+        229.60000000000002,
+        131.0,
+        190.28750000000002
+      ],
+      "quaternion": [
+        -0.7071067811865476,
+        4.329780281177466e-17,
+        0.7071067811865475,
+        4.329780281177467e-17
+      ]
+    },
+    "instance": "Lower_Module3_RetainingFrame",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FrontScrew1_1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontScrew1_1.brep",
+    "instance": "Lower_FrontScrew1_1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FrontNut1_1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontNut1_1.brep",
+    "instance": "Lower_FrontNut1_1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FrontScrew1_2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontScrew1_2.brep",
+    "instance": "Lower_FrontScrew1_2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FrontNut1_2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontNut1_2.brep",
+    "instance": "Lower_FrontNut1_2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FrontRetainer1",
+    "group": "Retainers",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-FrontRetainer",
+    "master": "source/print-masters/front-FrontRetainer.brep",
+    "placement": {
+      "translation": [
+        25.4,
+        -7.000000000000034,
+        198.28750000000002
+      ],
+      "quaternion": [
+        -0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Lower_FrontRetainer1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FrontScrew2_1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontScrew2_1.brep",
+    "instance": "Lower_FrontScrew2_1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FrontNut2_1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontNut2_1.brep",
+    "instance": "Lower_FrontNut2_1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FrontScrew2_2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontScrew2_2.brep",
+    "instance": "Lower_FrontScrew2_2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FrontNut2_2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontNut2_2.brep",
+    "instance": "Lower_FrontNut2_2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FrontRetainer2",
+    "group": "Retainers",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-FrontRetainer",
+    "master": "source/print-masters/front-FrontRetainer.brep",
+    "placement": {
+      "translation": [
+        95.4,
+        -7.000000000000034,
+        198.28750000000002
+      ],
+      "quaternion": [
+        -0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Lower_FrontRetainer2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FrontScrew3_1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontScrew3_1.brep",
+    "instance": "Lower_FrontScrew3_1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FrontNut3_1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontNut3_1.brep",
+    "instance": "Lower_FrontNut3_1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FrontScrew3_2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontScrew3_2.brep",
+    "instance": "Lower_FrontScrew3_2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FrontNut3_2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontNut3_2.brep",
+    "instance": "Lower_FrontNut3_2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FrontRetainer3",
+    "group": "Retainers",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-FrontRetainer",
+    "master": "source/print-masters/front-FrontRetainer.brep",
+    "placement": {
+      "translation": [
+        165.4,
+        -7.000000000000034,
+        198.28750000000002
+      ],
+      "quaternion": [
+        -0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Lower_FrontRetainer3",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieLeftLowerFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieLeftLowerFront.brep",
+    "instance": "Lower_TieLeftLowerFront",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutLeftLowerFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutLeftLowerFront.brep",
+    "instance": "Lower_NutLeftLowerFront",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieLeftLowerRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieLeftLowerRear.brep",
+    "instance": "Lower_TieLeftLowerRear",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutLeftLowerRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutLeftLowerRear.brep",
+    "instance": "Lower_NutLeftLowerRear",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieLeftUpperFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieLeftUpperFront.brep",
+    "instance": "Lower_TieLeftUpperFront",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutLeftUpperFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutLeftUpperFront.brep",
+    "instance": "Lower_NutLeftUpperFront",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieLeftUpperRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieLeftUpperRear.brep",
+    "instance": "Lower_TieLeftUpperRear",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutLeftUpperRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutLeftUpperRear.brep",
+    "instance": "Lower_NutLeftUpperRear",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieDivider1LowerFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider1LowerFront.brep",
+    "instance": "Lower_TieDivider1LowerFront",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutDivider1LowerFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider1LowerFront.brep",
+    "instance": "Lower_NutDivider1LowerFront",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieDivider1LowerRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider1LowerRear.brep",
+    "instance": "Lower_TieDivider1LowerRear",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutDivider1LowerRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider1LowerRear.brep",
+    "instance": "Lower_NutDivider1LowerRear",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieDivider1UpperFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider1UpperFront.brep",
+    "instance": "Lower_TieDivider1UpperFront",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutDivider1UpperFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider1UpperFront.brep",
+    "instance": "Lower_NutDivider1UpperFront",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieDivider1UpperRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider1UpperRear.brep",
+    "instance": "Lower_TieDivider1UpperRear",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutDivider1UpperRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider1UpperRear.brep",
+    "instance": "Lower_NutDivider1UpperRear",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieDivider2LowerFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider2LowerFront.brep",
+    "instance": "Lower_TieDivider2LowerFront",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutDivider2LowerFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider2LowerFront.brep",
+    "instance": "Lower_NutDivider2LowerFront",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieDivider2LowerRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider2LowerRear.brep",
+    "instance": "Lower_TieDivider2LowerRear",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutDivider2LowerRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider2LowerRear.brep",
+    "instance": "Lower_NutDivider2LowerRear",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieDivider2UpperFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider2UpperFront.brep",
+    "instance": "Lower_TieDivider2UpperFront",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutDivider2UpperFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider2UpperFront.brep",
+    "instance": "Lower_NutDivider2UpperFront",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieDivider2UpperRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider2UpperRear.brep",
+    "instance": "Lower_TieDivider2UpperRear",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutDivider2UpperRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider2UpperRear.brep",
+    "instance": "Lower_NutDivider2UpperRear",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieRightLowerFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieRightLowerFront.brep",
+    "instance": "Lower_TieRightLowerFront",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutRightLowerFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutRightLowerFront.brep",
+    "instance": "Lower_NutRightLowerFront",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieRightLowerRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieRightLowerRear.brep",
+    "instance": "Lower_TieRightLowerRear",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutRightLowerRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutRightLowerRear.brep",
+    "instance": "Lower_NutRightLowerRear",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieRightUpperFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieRightUpperFront.brep",
+    "instance": "Lower_TieRightUpperFront",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutRightUpperFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutRightUpperFront.brep",
+    "instance": "Lower_NutRightUpperFront",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieRightUpperRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieRightUpperRear.brep",
+    "instance": "Lower_TieRightUpperRear",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutRightUpperRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutRightUpperRear.brep",
+    "instance": "Lower_NutRightUpperRear",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieLeftBottom1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieLeftBottom1.brep",
+    "instance": "Lower_TieLeftBottom1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutLeftBottom1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutLeftBottom1.brep",
+    "instance": "Lower_NutLeftBottom1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieLeftBottom2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieLeftBottom2.brep",
+    "instance": "Lower_TieLeftBottom2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutLeftBottom2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutLeftBottom2.brep",
+    "instance": "Lower_NutLeftBottom2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieLeftTop1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieLeftTop1.brep",
+    "instance": "Lower_TieLeftTop1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutLeftTop1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutLeftTop1.brep",
+    "instance": "Lower_NutLeftTop1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieLeftTop2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieLeftTop2.brep",
+    "instance": "Lower_TieLeftTop2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutLeftTop2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutLeftTop2.brep",
+    "instance": "Lower_NutLeftTop2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieRightBottom1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieRightBottom1.brep",
+    "instance": "Lower_TieRightBottom1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutRightBottom1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutRightBottom1.brep",
+    "instance": "Lower_NutRightBottom1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieRightBottom2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieRightBottom2.brep",
+    "instance": "Lower_TieRightBottom2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutRightBottom2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutRightBottom2.brep",
+    "instance": "Lower_NutRightBottom2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieRightTop1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieRightTop1.brep",
+    "instance": "Lower_TieRightTop1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutRightTop1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutRightTop1.brep",
+    "instance": "Lower_NutRightTop1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieRightTop2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieRightTop2.brep",
+    "instance": "Lower_TieRightTop2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutRightTop2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutRightTop2.brep",
+    "instance": "Lower_NutRightTop2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieDivider1Bottom1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider1Bottom1.brep",
+    "instance": "Lower_TieDivider1Bottom1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutDivider1Bottom1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider1Bottom1.brep",
+    "instance": "Lower_NutDivider1Bottom1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieDivider1Bottom2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider1Bottom2.brep",
+    "instance": "Lower_TieDivider1Bottom2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutDivider1Bottom2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider1Bottom2.brep",
+    "instance": "Lower_NutDivider1Bottom2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieDivider1Top1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider1Top1.brep",
+    "instance": "Lower_TieDivider1Top1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutDivider1Top1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider1Top1.brep",
+    "instance": "Lower_NutDivider1Top1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieDivider1Top2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider1Top2.brep",
+    "instance": "Lower_TieDivider1Top2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutDivider1Top2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider1Top2.brep",
+    "instance": "Lower_NutDivider1Top2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieDivider2Bottom1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider2Bottom1.brep",
+    "instance": "Lower_TieDivider2Bottom1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutDivider2Bottom1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider2Bottom1.brep",
+    "instance": "Lower_NutDivider2Bottom1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieDivider2Bottom2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider2Bottom2.brep",
+    "instance": "Lower_TieDivider2Bottom2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutDivider2Bottom2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider2Bottom2.brep",
+    "instance": "Lower_NutDivider2Bottom2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieDivider2Top1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider2Top1.brep",
+    "instance": "Lower_TieDivider2Top1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutDivider2Top1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider2Top1.brep",
+    "instance": "Lower_NutDivider2Top1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TieDivider2Top2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider2Top2.brep",
+    "instance": "Lower_TieDivider2Top2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "NutDivider2Top2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider2Top2.brep",
+    "instance": "Lower_NutDivider2Top2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FasciaM51_1",
+    "group": "RailHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FasciaM51_1.brep",
+    "instance": "Lower_FasciaM51_1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FasciaM51_2",
+    "group": "RailHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FasciaM51_2.brep",
+    "instance": "Lower_FasciaM51_2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FasciaM51_3",
+    "group": "RailHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FasciaM51_3.brep",
+    "instance": "Lower_FasciaM51_3",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FasciaM52_1",
+    "group": "RailHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FasciaM52_1.brep",
+    "instance": "Lower_FasciaM52_1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FasciaM52_2",
+    "group": "RailHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FasciaM52_2.brep",
+    "instance": "Lower_FasciaM52_2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "FasciaM52_3",
+    "group": "RailHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FasciaM52_3.brep",
+    "instance": "Lower_FasciaM52_3",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Fascia",
+    "group": "Dock",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-FrontPanel",
+    "master": "source/print-masters/front-FrontPanel.brep",
+    "placement": {
+      "translation": [
+        0.0,
+        3.454458942179966e-14,
+        45.0
+      ],
+      "quaternion": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        -0.7071067811865475
+      ]
+    },
+    "instance": "Lower_Fascia",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "BottomX",
+    "group": "Dock",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-BottomX",
+    "master": "source/print-masters/shared-BottomX.brep",
+    "placement": {
+      "translation": [
+        25.5,
+        0.0,
+        46.28749999999997
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "instance": "Lower_BottomX",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "TopX",
+    "group": "Dock",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-TopX",
+    "master": "source/print-masters/shared-TopX.brep",
+    "placement": {
+      "translation": [
+        25.5,
+        135.0,
+        199.68750000000009
+      ],
+      "quaternion": [
+        -1.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17
+      ]
+    },
+    "instance": "Lower_TopX",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "LeftX",
+    "group": "Dock",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-LeftX",
+    "master": "source/print-masters/shared-LeftX.brep",
+    "placement": {
+      "translation": [
+        20.499999999999996,
+        -7.105427357601002e-15,
+        199.68750000000003
+      ],
+      "quaternion": [
+        0.0,
+        -0.7071067811865476,
+        0.0,
+        -0.7071067811865475
+      ]
+    },
+    "instance": "Lower_LeftX",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "RightX",
+    "group": "Dock",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-RightX",
+    "master": "source/print-masters/shared-RightX.brep",
+    "placement": {
+      "translation": [
+        237.5,
+        -7.105427357601002e-15,
+        46.28750000000001
+      ],
+      "quaternion": [
+        0.0,
+        -0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Lower_RightX",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "RearPortal",
+    "group": "Dock",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-RearPortal",
+    "master": "source/print-masters/front-RearPortal.brep",
+    "placement": {
+      "translation": [
+        20.5,
+        141.00000000000006,
+        46.28750000000001
+      ],
+      "quaternion": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        -0.7071067811865475
+      ]
+    },
+    "instance": "Lower_RearPortal",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Divider1X",
+    "group": "Dock",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-Divider1X",
+    "master": "source/print-masters/shared-Divider1X.brep",
+    "placement": {
+      "translation": [
+        98.0,
+        0.0,
+        55.28750000000001
+      ],
+      "quaternion": [
+        0.0,
+        -0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Lower_Divider1X",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Divider2X",
+    "group": "Dock",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-Divider2X",
+    "master": "source/print-masters/shared-Divider2X.brep",
+    "placement": {
+      "translation": [
+        168.00000000000003,
+        0.0,
+        55.28750000000001
+      ],
+      "quaternion": [
+        0.0,
+        -0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Lower_Divider2X",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Lever1",
+    "group": "PowerActuators",
+    "color": [
+      0.98,
+      0.47,
+      0.1
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-PowerLever",
+    "master": "source/print-masters/front-PowerLever.brep",
+    "placement": {
+      "translation": [
+        35.1,
+        109.72167929448916,
+        172.4799790568048
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Lower_Lever1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "PivotScrew1",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotScrew1.brep",
+    "instance": "Lower_PivotScrew1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "PivotNut1",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotNut1.brep",
+    "instance": "Lower_PivotNut1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "PivotLockNut1",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotLockNut1.brep",
+    "instance": "Lower_PivotLockNut1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "PivotModule1",
+    "group": "PowerActuators",
+    "color": [
+      0.4,
+      0.65,
+      0.72
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-PivotModule",
+    "master": "source/print-masters/front-PivotModule.brep",
+    "placement": {
+      "translation": [
+        20.400000000000002,
+        135.0,
+        173.2875
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Lower_PivotModule1",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "ModuleScrew11",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleScrew11.brep",
+    "instance": "Lower_ModuleScrew11",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "ModuleScrew21",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleScrew21.brep",
+    "instance": "Lower_ModuleScrew21",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "ModuleNut11",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleNut11.brep",
+    "instance": "Lower_ModuleNut11",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "ModuleNut21",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleNut21.brep",
+    "instance": "Lower_ModuleNut21",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Lever2",
+    "group": "PowerActuators",
+    "color": [
+      0.98,
+      0.47,
+      0.1
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-PowerLever",
+    "master": "source/print-masters/front-PowerLever.brep",
+    "placement": {
+      "translation": [
+        105.10000000000001,
+        109.72167929448916,
+        172.4799790568048
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Lower_Lever2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "PivotScrew2",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotScrew2.brep",
+    "instance": "Lower_PivotScrew2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "PivotNut2",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotNut2.brep",
+    "instance": "Lower_PivotNut2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "PivotLockNut2",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotLockNut2.brep",
+    "instance": "Lower_PivotLockNut2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "PivotModule2",
+    "group": "PowerActuators",
+    "color": [
+      0.4,
+      0.65,
+      0.72
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-PivotModule",
+    "master": "source/print-masters/front-PivotModule.brep",
+    "placement": {
+      "translation": [
+        90.4,
+        135.0,
+        173.2875
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Lower_PivotModule2",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "ModuleScrew12",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleScrew12.brep",
+    "instance": "Lower_ModuleScrew12",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "ModuleScrew22",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleScrew22.brep",
+    "instance": "Lower_ModuleScrew22",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "ModuleNut12",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleNut12.brep",
+    "instance": "Lower_ModuleNut12",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "ModuleNut22",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleNut22.brep",
+    "instance": "Lower_ModuleNut22",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Lever3",
+    "group": "PowerActuators",
+    "color": [
+      0.98,
+      0.47,
+      0.1
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-PowerLever",
+    "master": "source/print-masters/front-PowerLever.brep",
+    "placement": {
+      "translation": [
+        175.10000000000002,
+        109.72167929448916,
+        172.4799790568048
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Lower_Lever3",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "PivotScrew3",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotScrew3.brep",
+    "instance": "Lower_PivotScrew3",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "PivotNut3",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotNut3.brep",
+    "instance": "Lower_PivotNut3",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "PivotLockNut3",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotLockNut3.brep",
+    "instance": "Lower_PivotLockNut3",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "PivotModule3",
+    "group": "PowerActuators",
+    "color": [
+      0.4,
+      0.65,
+      0.72
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-PivotModule",
+    "master": "source/print-masters/front-PivotModule.brep",
+    "placement": {
+      "translation": [
+        160.4,
+        135.0,
+        173.2875
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Lower_PivotModule3",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "ModuleScrew13",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleScrew13.brep",
+    "instance": "Lower_ModuleScrew13",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "ModuleScrew23",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleScrew23.brep",
+    "instance": "Lower_ModuleScrew23",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "ModuleNut13",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleNut13.brep",
+    "instance": "Lower_ModuleNut13",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "ModuleNut23",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleNut23.brep",
+    "instance": "Lower_ModuleNut23",
+    "z_offset_mm": -17.8
+  },
+  {
+    "name": "Module1_BaseShoe",
+    "group": "Module1",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-BaseShoe",
+    "master": "source/print-masters/shared-BaseShoe.brep",
+    "placement": {
+      "translation": [
+        28.399999999999995,
+        -4.0,
+        190.2875
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Upper_Module1_BaseShoe",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module1_ClosureBolt1",
+    "group": "Module1",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_ClosureBolt1.brep",
+    "instance": "Upper_Module1_ClosureBolt1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module1_ClosureBolt2",
+    "group": "Module1",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_ClosureBolt2.brep",
+    "instance": "Upper_Module1_ClosureBolt2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module1_ClosureBolt3",
+    "group": "Module1",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_ClosureBolt3.brep",
+    "instance": "Upper_Module1_ClosureBolt3",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module1_ClosureBolt4",
+    "group": "Module1",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_ClosureBolt4.brep",
+    "instance": "Upper_Module1_ClosureBolt4",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module1_ClosureNut1",
+    "group": "Module1",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_ClosureNut1.brep",
+    "instance": "Upper_Module1_ClosureNut1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module1_ClosureNut2",
+    "group": "Module1",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_ClosureNut2.brep",
+    "instance": "Upper_Module1_ClosureNut2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module1_ClosureNut3",
+    "group": "Module1",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_ClosureNut3.brep",
+    "instance": "Upper_Module1_ClosureNut3",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module1_ClosureNut4",
+    "group": "Module1",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_ClosureNut4.brep",
+    "instance": "Upper_Module1_ClosureNut4",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module1_MacReference",
+    "group": "Module1",
+    "color": [
+      0.77,
+      0.8,
+      0.83
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module1_MacReference.brep",
+    "instance": "Upper_Module1_MacReference",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module1_RetainingFrame",
+    "group": "Module1",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-RetainingFrame",
+    "master": "source/print-masters/shared-RetainingFrame.brep",
+    "placement": {
+      "translation": [
+        89.60000000000002,
+        131.0,
+        190.28750000000002
+      ],
+      "quaternion": [
+        -0.7071067811865476,
+        4.329780281177466e-17,
+        0.7071067811865475,
+        4.329780281177467e-17
+      ]
+    },
+    "instance": "Upper_Module1_RetainingFrame",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module2_BaseShoe",
+    "group": "Module2",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-BaseShoe",
+    "master": "source/print-masters/shared-BaseShoe.brep",
+    "placement": {
+      "translation": [
+        98.4,
+        -4.0,
+        190.2875
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Upper_Module2_BaseShoe",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module2_ClosureBolt1",
+    "group": "Module2",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_ClosureBolt1.brep",
+    "instance": "Upper_Module2_ClosureBolt1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module2_ClosureBolt2",
+    "group": "Module2",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_ClosureBolt2.brep",
+    "instance": "Upper_Module2_ClosureBolt2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module2_ClosureBolt3",
+    "group": "Module2",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_ClosureBolt3.brep",
+    "instance": "Upper_Module2_ClosureBolt3",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module2_ClosureBolt4",
+    "group": "Module2",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_ClosureBolt4.brep",
+    "instance": "Upper_Module2_ClosureBolt4",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module2_ClosureNut1",
+    "group": "Module2",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_ClosureNut1.brep",
+    "instance": "Upper_Module2_ClosureNut1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module2_ClosureNut2",
+    "group": "Module2",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_ClosureNut2.brep",
+    "instance": "Upper_Module2_ClosureNut2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module2_ClosureNut3",
+    "group": "Module2",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_ClosureNut3.brep",
+    "instance": "Upper_Module2_ClosureNut3",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module2_ClosureNut4",
+    "group": "Module2",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_ClosureNut4.brep",
+    "instance": "Upper_Module2_ClosureNut4",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module2_MacReference",
+    "group": "Module2",
+    "color": [
+      0.77,
+      0.8,
+      0.83
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module2_MacReference.brep",
+    "instance": "Upper_Module2_MacReference",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module2_RetainingFrame",
+    "group": "Module2",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-RetainingFrame",
+    "master": "source/print-masters/shared-RetainingFrame.brep",
+    "placement": {
+      "translation": [
+        159.60000000000002,
+        131.0,
+        190.28750000000002
+      ],
+      "quaternion": [
+        -0.7071067811865476,
+        4.329780281177466e-17,
+        0.7071067811865475,
+        4.329780281177467e-17
+      ]
+    },
+    "instance": "Upper_Module2_RetainingFrame",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module3_BaseShoe",
+    "group": "Module3",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-BaseShoe",
+    "master": "source/print-masters/shared-BaseShoe.brep",
+    "placement": {
+      "translation": [
+        168.4,
+        -4.0,
+        190.2875
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Upper_Module3_BaseShoe",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module3_ClosureBolt1",
+    "group": "Module3",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_ClosureBolt1.brep",
+    "instance": "Upper_Module3_ClosureBolt1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module3_ClosureBolt2",
+    "group": "Module3",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_ClosureBolt2.brep",
+    "instance": "Upper_Module3_ClosureBolt2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module3_ClosureBolt3",
+    "group": "Module3",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_ClosureBolt3.brep",
+    "instance": "Upper_Module3_ClosureBolt3",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module3_ClosureBolt4",
+    "group": "Module3",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_ClosureBolt4.brep",
+    "instance": "Upper_Module3_ClosureBolt4",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module3_ClosureNut1",
+    "group": "Module3",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_ClosureNut1.brep",
+    "instance": "Upper_Module3_ClosureNut1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module3_ClosureNut2",
+    "group": "Module3",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_ClosureNut2.brep",
+    "instance": "Upper_Module3_ClosureNut2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module3_ClosureNut3",
+    "group": "Module3",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_ClosureNut3.brep",
+    "instance": "Upper_Module3_ClosureNut3",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module3_ClosureNut4",
+    "group": "Module3",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_ClosureNut4.brep",
+    "instance": "Upper_Module3_ClosureNut4",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module3_MacReference",
+    "group": "Module3",
+    "color": [
+      0.77,
+      0.8,
+      0.83
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-Module3_MacReference.brep",
+    "instance": "Upper_Module3_MacReference",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Module3_RetainingFrame",
+    "group": "Module3",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-RetainingFrame",
+    "master": "source/print-masters/shared-RetainingFrame.brep",
+    "placement": {
+      "translation": [
+        229.60000000000002,
+        131.0,
+        190.28750000000002
+      ],
+      "quaternion": [
+        -0.7071067811865476,
+        4.329780281177466e-17,
+        0.7071067811865475,
+        4.329780281177467e-17
+      ]
+    },
+    "instance": "Upper_Module3_RetainingFrame",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FrontScrew1_1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontScrew1_1.brep",
+    "instance": "Upper_FrontScrew1_1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FrontNut1_1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontNut1_1.brep",
+    "instance": "Upper_FrontNut1_1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FrontScrew1_2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontScrew1_2.brep",
+    "instance": "Upper_FrontScrew1_2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FrontNut1_2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontNut1_2.brep",
+    "instance": "Upper_FrontNut1_2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FrontRetainer1",
+    "group": "Retainers",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-FrontRetainer",
+    "master": "source/print-masters/front-FrontRetainer.brep",
+    "placement": {
+      "translation": [
+        25.4,
+        -7.000000000000034,
+        198.28750000000002
+      ],
+      "quaternion": [
+        -0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Upper_FrontRetainer1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FrontScrew2_1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontScrew2_1.brep",
+    "instance": "Upper_FrontScrew2_1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FrontNut2_1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontNut2_1.brep",
+    "instance": "Upper_FrontNut2_1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FrontScrew2_2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontScrew2_2.brep",
+    "instance": "Upper_FrontScrew2_2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FrontNut2_2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontNut2_2.brep",
+    "instance": "Upper_FrontNut2_2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FrontRetainer2",
+    "group": "Retainers",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-FrontRetainer",
+    "master": "source/print-masters/front-FrontRetainer.brep",
+    "placement": {
+      "translation": [
+        95.4,
+        -7.000000000000034,
+        198.28750000000002
+      ],
+      "quaternion": [
+        -0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Upper_FrontRetainer2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FrontScrew3_1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontScrew3_1.brep",
+    "instance": "Upper_FrontScrew3_1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FrontNut3_1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontNut3_1.brep",
+    "instance": "Upper_FrontNut3_1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FrontScrew3_2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontScrew3_2.brep",
+    "instance": "Upper_FrontScrew3_2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FrontNut3_2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FrontNut3_2.brep",
+    "instance": "Upper_FrontNut3_2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FrontRetainer3",
+    "group": "Retainers",
+    "color": [
+      0.28,
+      0.66,
+      0.69
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-FrontRetainer",
+    "master": "source/print-masters/front-FrontRetainer.brep",
+    "placement": {
+      "translation": [
+        165.4,
+        -7.000000000000034,
+        198.28750000000002
+      ],
+      "quaternion": [
+        -0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Upper_FrontRetainer3",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieLeftLowerFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieLeftLowerFront.brep",
+    "instance": "Upper_TieLeftLowerFront",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutLeftLowerFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutLeftLowerFront.brep",
+    "instance": "Upper_NutLeftLowerFront",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieLeftLowerRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieLeftLowerRear.brep",
+    "instance": "Upper_TieLeftLowerRear",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutLeftLowerRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutLeftLowerRear.brep",
+    "instance": "Upper_NutLeftLowerRear",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieLeftUpperFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieLeftUpperFront.brep",
+    "instance": "Upper_TieLeftUpperFront",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutLeftUpperFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutLeftUpperFront.brep",
+    "instance": "Upper_NutLeftUpperFront",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieLeftUpperRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieLeftUpperRear.brep",
+    "instance": "Upper_TieLeftUpperRear",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutLeftUpperRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutLeftUpperRear.brep",
+    "instance": "Upper_NutLeftUpperRear",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieDivider1LowerFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider1LowerFront.brep",
+    "instance": "Upper_TieDivider1LowerFront",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutDivider1LowerFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider1LowerFront.brep",
+    "instance": "Upper_NutDivider1LowerFront",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieDivider1LowerRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider1LowerRear.brep",
+    "instance": "Upper_TieDivider1LowerRear",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutDivider1LowerRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider1LowerRear.brep",
+    "instance": "Upper_NutDivider1LowerRear",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieDivider1UpperFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider1UpperFront.brep",
+    "instance": "Upper_TieDivider1UpperFront",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutDivider1UpperFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider1UpperFront.brep",
+    "instance": "Upper_NutDivider1UpperFront",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieDivider1UpperRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider1UpperRear.brep",
+    "instance": "Upper_TieDivider1UpperRear",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutDivider1UpperRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider1UpperRear.brep",
+    "instance": "Upper_NutDivider1UpperRear",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieDivider2LowerFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider2LowerFront.brep",
+    "instance": "Upper_TieDivider2LowerFront",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutDivider2LowerFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider2LowerFront.brep",
+    "instance": "Upper_NutDivider2LowerFront",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieDivider2LowerRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider2LowerRear.brep",
+    "instance": "Upper_TieDivider2LowerRear",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutDivider2LowerRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider2LowerRear.brep",
+    "instance": "Upper_NutDivider2LowerRear",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieDivider2UpperFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider2UpperFront.brep",
+    "instance": "Upper_TieDivider2UpperFront",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutDivider2UpperFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider2UpperFront.brep",
+    "instance": "Upper_NutDivider2UpperFront",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieDivider2UpperRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider2UpperRear.brep",
+    "instance": "Upper_TieDivider2UpperRear",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutDivider2UpperRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider2UpperRear.brep",
+    "instance": "Upper_NutDivider2UpperRear",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieRightLowerFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieRightLowerFront.brep",
+    "instance": "Upper_TieRightLowerFront",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutRightLowerFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutRightLowerFront.brep",
+    "instance": "Upper_NutRightLowerFront",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieRightLowerRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieRightLowerRear.brep",
+    "instance": "Upper_TieRightLowerRear",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutRightLowerRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutRightLowerRear.brep",
+    "instance": "Upper_NutRightLowerRear",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieRightUpperFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieRightUpperFront.brep",
+    "instance": "Upper_TieRightUpperFront",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutRightUpperFront",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutRightUpperFront.brep",
+    "instance": "Upper_NutRightUpperFront",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieRightUpperRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieRightUpperRear.brep",
+    "instance": "Upper_TieRightUpperRear",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutRightUpperRear",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutRightUpperRear.brep",
+    "instance": "Upper_NutRightUpperRear",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieLeftBottom1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieLeftBottom1.brep",
+    "instance": "Upper_TieLeftBottom1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutLeftBottom1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutLeftBottom1.brep",
+    "instance": "Upper_NutLeftBottom1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieLeftBottom2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieLeftBottom2.brep",
+    "instance": "Upper_TieLeftBottom2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutLeftBottom2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutLeftBottom2.brep",
+    "instance": "Upper_NutLeftBottom2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieLeftTop1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieLeftTop1.brep",
+    "instance": "Upper_TieLeftTop1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutLeftTop1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutLeftTop1.brep",
+    "instance": "Upper_NutLeftTop1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieLeftTop2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieLeftTop2.brep",
+    "instance": "Upper_TieLeftTop2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutLeftTop2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutLeftTop2.brep",
+    "instance": "Upper_NutLeftTop2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieRightBottom1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieRightBottom1.brep",
+    "instance": "Upper_TieRightBottom1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutRightBottom1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutRightBottom1.brep",
+    "instance": "Upper_NutRightBottom1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieRightBottom2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieRightBottom2.brep",
+    "instance": "Upper_TieRightBottom2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutRightBottom2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutRightBottom2.brep",
+    "instance": "Upper_NutRightBottom2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieRightTop1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieRightTop1.brep",
+    "instance": "Upper_TieRightTop1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutRightTop1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutRightTop1.brep",
+    "instance": "Upper_NutRightTop1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieRightTop2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieRightTop2.brep",
+    "instance": "Upper_TieRightTop2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutRightTop2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutRightTop2.brep",
+    "instance": "Upper_NutRightTop2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieDivider1Bottom1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider1Bottom1.brep",
+    "instance": "Upper_TieDivider1Bottom1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutDivider1Bottom1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider1Bottom1.brep",
+    "instance": "Upper_NutDivider1Bottom1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieDivider1Bottom2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider1Bottom2.brep",
+    "instance": "Upper_TieDivider1Bottom2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutDivider1Bottom2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider1Bottom2.brep",
+    "instance": "Upper_NutDivider1Bottom2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieDivider1Top1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider1Top1.brep",
+    "instance": "Upper_TieDivider1Top1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutDivider1Top1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider1Top1.brep",
+    "instance": "Upper_NutDivider1Top1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieDivider1Top2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider1Top2.brep",
+    "instance": "Upper_TieDivider1Top2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutDivider1Top2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider1Top2.brep",
+    "instance": "Upper_NutDivider1Top2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieDivider2Bottom1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider2Bottom1.brep",
+    "instance": "Upper_TieDivider2Bottom1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutDivider2Bottom1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider2Bottom1.brep",
+    "instance": "Upper_NutDivider2Bottom1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieDivider2Bottom2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider2Bottom2.brep",
+    "instance": "Upper_TieDivider2Bottom2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutDivider2Bottom2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider2Bottom2.brep",
+    "instance": "Upper_NutDivider2Bottom2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieDivider2Top1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider2Top1.brep",
+    "instance": "Upper_TieDivider2Top1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutDivider2Top1",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider2Top1.brep",
+    "instance": "Upper_NutDivider2Top1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TieDivider2Top2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-TieDivider2Top2.brep",
+    "instance": "Upper_TieDivider2Top2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "NutDivider2Top2",
+    "group": "MountHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-NutDivider2Top2.brep",
+    "instance": "Upper_NutDivider2Top2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FasciaM51_1",
+    "group": "RailHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FasciaM51_1.brep",
+    "instance": "Upper_FasciaM51_1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FasciaM51_2",
+    "group": "RailHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FasciaM51_2.brep",
+    "instance": "Upper_FasciaM51_2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FasciaM51_3",
+    "group": "RailHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FasciaM51_3.brep",
+    "instance": "Upper_FasciaM51_3",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FasciaM52_1",
+    "group": "RailHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FasciaM52_1.brep",
+    "instance": "Upper_FasciaM52_1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FasciaM52_2",
+    "group": "RailHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FasciaM52_2.brep",
+    "instance": "Upper_FasciaM52_2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "FasciaM52_3",
+    "group": "RailHardware",
+    "color": [
+      0.48,
+      0.55,
+      0.61
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-FasciaM52_3.brep",
+    "instance": "Upper_FasciaM52_3",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Fascia",
+    "group": "Dock",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-FrontPanel",
+    "master": "source/print-masters/front-FrontPanel.brep",
+    "placement": {
+      "translation": [
+        0.0,
+        3.454458942179966e-14,
+        45.0
+      ],
+      "quaternion": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        -0.7071067811865475
+      ]
+    },
+    "instance": "Upper_Fascia",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "BottomX",
+    "group": "Dock",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-BottomX",
+    "master": "source/print-masters/shared-BottomX.brep",
+    "placement": {
+      "translation": [
+        25.5,
+        0.0,
+        46.28749999999997
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "instance": "Upper_BottomX",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "TopX",
+    "group": "Dock",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-TopX",
+    "master": "source/print-masters/shared-TopX.brep",
+    "placement": {
+      "translation": [
+        25.5,
+        135.0,
+        199.68750000000009
+      ],
+      "quaternion": [
+        -1.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17
+      ]
+    },
+    "instance": "Upper_TopX",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "LeftX",
+    "group": "Dock",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-LeftX",
+    "master": "source/print-masters/shared-LeftX.brep",
+    "placement": {
+      "translation": [
+        20.499999999999996,
+        -7.105427357601002e-15,
+        199.68750000000003
+      ],
+      "quaternion": [
+        0.0,
+        -0.7071067811865476,
+        0.0,
+        -0.7071067811865475
+      ]
+    },
+    "instance": "Upper_LeftX",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "RightX",
+    "group": "Dock",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-RightX",
+    "master": "source/print-masters/shared-RightX.brep",
+    "placement": {
+      "translation": [
+        237.5,
+        -7.105427357601002e-15,
+        46.28750000000001
+      ],
+      "quaternion": [
+        0.0,
+        -0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Upper_RightX",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "RearPortal",
+    "group": "Dock",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-RearPortal",
+    "master": "source/print-masters/front-RearPortal.brep",
+    "placement": {
+      "translation": [
+        20.5,
+        141.00000000000006,
+        46.28750000000001
+      ],
+      "quaternion": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        -0.7071067811865475
+      ]
+    },
+    "instance": "Upper_RearPortal",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Divider1X",
+    "group": "Dock",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-Divider1X",
+    "master": "source/print-masters/shared-Divider1X.brep",
+    "placement": {
+      "translation": [
+        98.0,
+        0.0,
+        55.28750000000001
+      ],
+      "quaternion": [
+        0.0,
+        -0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Upper_Divider1X",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Divider2X",
+    "group": "Dock",
+    "color": [
+      0.13,
+      0.49,
+      0.53
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "shared-Divider2X",
+    "master": "source/print-masters/shared-Divider2X.brep",
+    "placement": {
+      "translation": [
+        168.00000000000003,
+        0.0,
+        55.28750000000001
+      ],
+      "quaternion": [
+        0.0,
+        -0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Upper_Divider2X",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Lever1",
+    "group": "PowerActuators",
+    "color": [
+      0.98,
+      0.47,
+      0.1
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-PowerLever",
+    "master": "source/print-masters/front-PowerLever.brep",
+    "placement": {
+      "translation": [
+        35.1,
+        109.72167929448916,
+        172.4799790568048
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Upper_Lever1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "PivotScrew1",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotScrew1.brep",
+    "instance": "Upper_PivotScrew1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "PivotNut1",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotNut1.brep",
+    "instance": "Upper_PivotNut1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "PivotLockNut1",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotLockNut1.brep",
+    "instance": "Upper_PivotLockNut1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "PivotModule1",
+    "group": "PowerActuators",
+    "color": [
+      0.4,
+      0.65,
+      0.72
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-PivotModule",
+    "master": "source/print-masters/front-PivotModule.brep",
+    "placement": {
+      "translation": [
+        20.400000000000002,
+        135.0,
+        173.2875
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Upper_PivotModule1",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "ModuleScrew11",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleScrew11.brep",
+    "instance": "Upper_ModuleScrew11",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "ModuleScrew21",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleScrew21.brep",
+    "instance": "Upper_ModuleScrew21",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "ModuleNut11",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleNut11.brep",
+    "instance": "Upper_ModuleNut11",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "ModuleNut21",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleNut21.brep",
+    "instance": "Upper_ModuleNut21",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Lever2",
+    "group": "PowerActuators",
+    "color": [
+      0.98,
+      0.47,
+      0.1
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-PowerLever",
+    "master": "source/print-masters/front-PowerLever.brep",
+    "placement": {
+      "translation": [
+        105.10000000000001,
+        109.72167929448916,
+        172.4799790568048
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Upper_Lever2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "PivotScrew2",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotScrew2.brep",
+    "instance": "Upper_PivotScrew2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "PivotNut2",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotNut2.brep",
+    "instance": "Upper_PivotNut2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "PivotLockNut2",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotLockNut2.brep",
+    "instance": "Upper_PivotLockNut2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "PivotModule2",
+    "group": "PowerActuators",
+    "color": [
+      0.4,
+      0.65,
+      0.72
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-PivotModule",
+    "master": "source/print-masters/front-PivotModule.brep",
+    "placement": {
+      "translation": [
+        90.4,
+        135.0,
+        173.2875
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Upper_PivotModule2",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "ModuleScrew12",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleScrew12.brep",
+    "instance": "Upper_ModuleScrew12",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "ModuleScrew22",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleScrew22.brep",
+    "instance": "Upper_ModuleScrew22",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "ModuleNut12",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleNut12.brep",
+    "instance": "Upper_ModuleNut12",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "ModuleNut22",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleNut22.brep",
+    "instance": "Upper_ModuleNut22",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "Lever3",
+    "group": "PowerActuators",
+    "color": [
+      0.98,
+      0.47,
+      0.1
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-PowerLever",
+    "master": "source/print-masters/front-PowerLever.brep",
+    "placement": {
+      "translation": [
+        175.10000000000002,
+        109.72167929448916,
+        172.4799790568048
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Upper_Lever3",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "PivotScrew3",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotScrew3.brep",
+    "instance": "Upper_PivotScrew3",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "PivotNut3",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotNut3.brep",
+    "instance": "Upper_PivotNut3",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "PivotLockNut3",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-PivotLockNut3.brep",
+    "instance": "Upper_PivotLockNut3",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "PivotModule3",
+    "group": "PowerActuators",
+    "color": [
+      0.4,
+      0.65,
+      0.72
+    ],
+    "printed": true,
+    "visible": true,
+    "part_id": "front-PivotModule",
+    "master": "source/print-masters/front-PivotModule.brep",
+    "placement": {
+      "translation": [
+        160.4,
+        135.0,
+        173.2875
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "instance": "Upper_PivotModule3",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "ModuleScrew13",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleScrew13.brep",
+    "instance": "Upper_ModuleScrew13",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "ModuleScrew23",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleScrew23.brep",
+    "instance": "Upper_ModuleScrew23",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "ModuleNut13",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleNut13.brep",
+    "instance": "Upper_ModuleNut13",
+    "z_offset_mm": 137.775
+  },
+  {
+    "name": "ModuleNut23",
+    "group": "PowerActuators",
+    "color": [
+      0.55,
+      0.57,
+      0.6
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/row-ModuleNut23.brep",
+    "instance": "Upper_ModuleNut23",
+    "z_offset_mm": 137.775
+  }
+]

@@ -1,0 +1,10 @@
+* text=auto
+*.FCStd binary
+*.stl binary
+*.3mf binary
+*.png binary
+*.brep binary
+*.step -diff
+options/**/cad/** linguist-generated=true
+shared/cad/** linguist-generated=true
+validation/** linguist-generated=true

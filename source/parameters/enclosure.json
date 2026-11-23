@@ -1,0 +1,18 @@
+{
+  "measured_device_mm": [
+    127.07,
+    127.07,
+    43.09
+  ],
+  "interior_xy_mm": [
+    127.17,
+    127.17
+  ],
+  "metal_bearing_span_mm": 43.19,
+  "total_nominal_clearance_mm": 0.1,
+  "exterior_enclosure_mm": [
+    135,
+    135,
+    61.2
+  ]
+}

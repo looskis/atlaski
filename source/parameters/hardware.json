@@ -1,0 +1,66 @@
+{
+  "structural_screws": {
+    "M3x12": 48,
+    "M3x16": 16
+  },
+  "retainers": {
+    "M3x8": 12,
+    "part_thickness_mm": 3,
+    "screw_tip_past_nut_mm": 1.6,
+    "screw_tip_into_cage_mm": 1,
+    "tip_clearance": "Blind reliefs in matching v8 TopX and BottomX"
+  },
+  "unchanged_enclosures": {
+    "M3x30": 24
+  },
+  "total_M3_nuts": 100,
+  "nut_AF_mm": 5.45,
+  "nut_thickness_mm": 2.27,
+  "pocket_AF_mm": 5.75,
+  "pocket_thickness_mm": 2.67,
+  "head_diameter_mm": 5.82,
+  "countersink_angle_assumed_deg": 90,
+  "structural_tip_past_nut_mm": {
+    "front": 0.93,
+    "rear": 0.6,
+    "outer_horizontal": 0.63,
+    "divider_vertical": 0.93
+  },
+  "M5": {
+    "count": 12,
+    "shown_length_mm": 10,
+    "provisional": true,
+    "facade_mm": 7,
+    "nominal_penetration_mm": 4,
+    "recess_depth_mm": 1,
+    "recess_diameter_mm": 11,
+    "remaining_facade_web_mm": 6,
+    "schematic_head_height_mm": 3,
+    "schematic_head_proud_mm": 2,
+    "washer_included": false,
+    "length_reference": "under head",
+    "nominal_penetration_is_not_thread_engagement": true,
+    "measured_head_diameter_mm": 10.38,
+    "measured_under_head_length_mm": 10,
+    "radial_head_clearance_mm": 0.31,
+    "head_height_assumed": true,
+    "measurement_source": "User caliper measurements: head diameter 10.38 mm, shaft length 10 mm"
+  },
+  "source_variant": "v8 uniform7",
+  "quantities_apply_to": "two Mac rows / six Macs",
+  "power_levers": {
+    "M3x16_countersunk": 6,
+    "M3_plain_nuts": 12,
+    "head_diameter_mm": 5.82,
+    "nut_AF_mm": 5.45,
+    "nut_thickness_mm": 2.27,
+    "countersink_angle_assumed_deg": 90,
+    "note": "Additional to structural hardware. Lock each pair of nuts together without clamping the lever."
+  },
+  "pivot_modules": {
+    "M3x8_countersunk": 12,
+    "M3_plain_nuts": 12,
+    "note": "Two screws and captive plain nuts per removable module. Screws tighten fully; this is not the moving pivot."
+  },
+  "total_M3_nuts_including_power_levers_and_modules": 124
+}

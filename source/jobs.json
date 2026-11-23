@@ -1,0 +1,212 @@
+[
+  {
+    "file": "options/front-release/jobs/01-FrontPanel-unsliced.3mf",
+    "group": "options/front-release",
+    "print_times": 2,
+    "objects": [
+      "Fascia"
+    ],
+    "sha256": "5474b0074737aaa69aa86ec8fc36925cd752fe7cd675e718c9d199bcb3a0c480",
+    "sliced": false,
+    "preserved_original_geometry": true
+  },
+  {
+    "file": "options/front-release/jobs/02-FrontRetainers-x3-unsliced.3mf",
+    "group": "options/front-release",
+    "print_times": 2,
+    "objects": [
+      "FrontRetainer1",
+      "FrontRetainer2",
+      "FrontRetainer3"
+    ],
+    "sha256": "7f2a78c5636e0c43e164fc0fffe2cfcc9a3978c006f0a9ecb999d50bc77549f3",
+    "sliced": false,
+    "preserved_original_geometry": true
+  },
+  {
+    "file": "shared/jobs/03-BottomX-unsliced.3mf",
+    "group": "shared",
+    "print_times": 2,
+    "objects": [
+      "BottomX"
+    ],
+    "sha256": "e9b2ea2284d0e24dbf2b39061839d68de9689fe6287a6569bb580aa1f984c747",
+    "sliced": false,
+    "preserved_original_geometry": true
+  },
+  {
+    "file": "shared/jobs/04-TopX-unsliced.3mf",
+    "group": "shared",
+    "print_times": 2,
+    "objects": [
+      "TopX"
+    ],
+    "sha256": "18034faf7fd273b1d0a1639daaa8685b9e9c8623adbac584fea8f1fb5a1f163c",
+    "sliced": false,
+    "preserved_original_geometry": true
+  },
+  {
+    "file": "shared/jobs/05-Divider1X-unsliced.3mf",
+    "group": "shared",
+    "print_times": 2,
+    "objects": [
+      "Divider1X"
+    ],
+    "sha256": "e2113465cb4192c39dd2a7c3b161464c076ee24a8218e9cfd92e35b5edcf6857",
+    "sliced": false,
+    "preserved_original_geometry": true
+  },
+  {
+    "file": "shared/jobs/06-Divider2X-unsliced.3mf",
+    "group": "shared",
+    "print_times": 2,
+    "objects": [
+      "Divider2X"
+    ],
+    "sha256": "90d64c5b170148501bc2bfb320668f031de72ae6915107e796e97e9307fac8ec",
+    "sliced": false,
+    "preserved_original_geometry": true
+  },
+  {
+    "file": "shared/jobs/07-LeftX-unsliced.3mf",
+    "group": "shared",
+    "print_times": 2,
+    "objects": [
+      "LeftX"
+    ],
+    "sha256": "5cb2ccdbdd142361b113805e32a70e8cdd4208e574af48baed23e4e7e43a937b",
+    "sliced": false,
+    "preserved_original_geometry": true
+  },
+  {
+    "file": "shared/jobs/08-RightX-unsliced.3mf",
+    "group": "shared",
+    "print_times": 2,
+    "objects": [
+      "RightX"
+    ],
+    "sha256": "aaefca2273dc7c211f168796d3c4ef65f88fe0b654edbba0b1edecba5ca37598",
+    "sliced": false,
+    "preserved_original_geometry": true
+  },
+  {
+    "file": "options/front-release/jobs/09-RearPortal-unsliced.3mf",
+    "group": "options/front-release",
+    "print_times": 2,
+    "objects": [
+      "RearPortal"
+    ],
+    "sha256": "2ce98c78b32bb624b22ae08c8a371ce5fda618c2268a095c9afa3b25d26cb6f3",
+    "sliced": false,
+    "preserved_original_geometry": true
+  },
+  {
+    "file": "shared/jobs/10-BaseShoe-unsliced.3mf",
+    "group": "shared",
+    "print_times": 6,
+    "objects": [
+      "BaseShoe"
+    ],
+    "sha256": "0770fb54f640da4606eb2c38bc274ee4878bcb80b09ff6bcbef59fc2061bd0e0",
+    "sliced": false,
+    "preserved_original_geometry": true
+  },
+  {
+    "file": "shared/jobs/11-RetainingFrame-unsliced.3mf",
+    "group": "shared",
+    "print_times": 6,
+    "objects": [
+      "RetainingFrame"
+    ],
+    "sha256": "fd16d01f696cbf77935eab24a89ab3473122fe48ec683883b9ef6aa27dbc329a",
+    "sliced": false,
+    "preserved_original_geometry": true
+  },
+  {
+    "file": "options/front-release/jobs/12-RearPowerLevers-x3-unsliced.3mf",
+    "group": "options/front-release",
+    "print_times": 2,
+    "objects": [
+      "Lever",
+      "Lever",
+      "Lever"
+    ],
+    "sha256": "4189a902193dd59181265c70ce6437fcb3f3cacd7da78f065e52f0490e9a55dd",
+    "sliced": false,
+    "preserved_original_geometry": true
+  },
+  {
+    "file": "options/front-release/jobs/13-PivotModules-x3-unsliced.3mf",
+    "group": "options/front-release",
+    "print_times": 2,
+    "objects": [
+      "PivotModule",
+      "PivotModule",
+      "PivotModule"
+    ],
+    "sha256": "ff782b6634f4380fee91547335a47a35069f1e8f96057110ca314274e3e0ca49",
+    "sliced": false,
+    "preserved_original_geometry": true
+  },
+  {
+    "file": "options/rear-release/jobs/01-FrontPanel-unsliced.3mf",
+    "group": "options/rear-release",
+    "print_times": 2,
+    "objects": [
+      "FrontPanel"
+    ],
+    "sha256": "a595547468a5a5014a67a6cbee1b8b212d2d3659e3f0e65750604e352de8a697",
+    "sliced": false,
+    "preserved_original_geometry": false
+  },
+  {
+    "file": "options/rear-release/jobs/02-RearPortal-unsliced.3mf",
+    "group": "options/rear-release",
+    "print_times": 2,
+    "objects": [
+      "RearPortal"
+    ],
+    "sha256": "01f4d8fbe95fcb94530dad7b95e936d34653e8b89fbfb069aea9c986ee641613",
+    "sliced": false,
+    "preserved_original_geometry": false
+  },
+  {
+    "file": "options/rear-release/jobs/03-RearRetainer-x3-unsliced.3mf",
+    "group": "options/rear-release",
+    "print_times": 2,
+    "objects": [
+      "RearRetainer",
+      "RearRetainer",
+      "RearRetainer"
+    ],
+    "sha256": "9213e983bff9dd35f3f5f83ddde8021e0d9cf04ce96b6dd68d7ff69b9bd50d35",
+    "sliced": false,
+    "preserved_original_geometry": false
+  },
+  {
+    "file": "options/rear-release/jobs/04-PowerLever-x3-unsliced.3mf",
+    "group": "options/rear-release",
+    "print_times": 2,
+    "objects": [
+      "PowerLever",
+      "PowerLever",
+      "PowerLever"
+    ],
+    "sha256": "5b930d598f459f124416670c44f598f186a535e8f66f0bf96612afdf68506538",
+    "sliced": false,
+    "preserved_original_geometry": false
+  },
+  {
+    "file": "options/rear-release/jobs/05-PivotModule-x3-unsliced.3mf",
+    "group": "options/rear-release",
+    "print_times": 2,
+    "objects": [
+      "PivotModule",
+      "PivotModule",
+      "PivotModule"
+    ],
+    "sha256": "2ef0f0108dfda74198f65f5ec4b586e3bfd31bca58a3897a0d26218968b90e45",
+    "sliced": false,
+    "preserved_original_geometry": false
+  }
+]

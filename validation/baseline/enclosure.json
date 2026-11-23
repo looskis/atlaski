@@ -1,0 +1,61 @@
+{
+  "part_validity": {
+    "RetainingFrame": true,
+    "ClosureBolt1": true,
+    "OriginalMacReference": true,
+    "ClosureNut1": true,
+    "ClosureNut3": true,
+    "ClosureNut2": true,
+    "MeasuredFitProxy": true,
+    "ClosureBolt4": true,
+    "BaseShoe": true,
+    "ClosureBolt3": true,
+    "ClosureBolt2": true,
+    "ClosureNut4": true
+  },
+  "hardware_unchanged": [
+    "ClosureBolt1",
+    "ClosureNut1",
+    "ClosureNut3",
+    "ClosureNut2",
+    "ClosureBolt4",
+    "ClosureBolt3",
+    "ClosureBolt2",
+    "ClosureNut4"
+  ],
+  "outer_envelope_and_closure_regions_preserved": true,
+  "static_interferences": [],
+  "first_contact_mm": {
+    "right": {
+      "clear_until": 0.045312500000000006,
+      "collision_by": 0.046875
+    },
+    "left": {
+      "clear_until": 0.045312500000000006,
+      "collision_by": 0.046875
+    },
+    "rear": {
+      "clear_until": 0.046875,
+      "collision_by": 0.0484375
+    },
+    "front": {
+      "clear_until": 0.046875,
+      "collision_by": 0.0484375
+    },
+    "up": {
+      "clear_until": 0.1,
+      "collision_by": 0.1015625
+    },
+    "down": {
+      "clear_until": 0.0,
+      "collision_by": 0.0015625
+    }
+  },
+  "sampled_loading_and_keeper_removal": true,
+  "existing_connector_vent_and_nut_access_allowances_preserved": true,
+  "limitations": [
+    "Collision checks use an approximate fit proxy adjusted to measured overall width/depth and bearing height; detailed actual profile and ports remain unmeasured.",
+    "0.10 mm nominal total gaps are intentionally tight; actual printer dimensional error is not measured.",
+    "No physical fit or grip/strength qualification. Print one pair before repeating."
+  ]
+}

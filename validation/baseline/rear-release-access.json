@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "retainer_nut_insertion_checks": 42,
+  "retainer_driver_diameter_mm": 8,
+  "retainer_driver_checks": 6,
+  "loading_sequence": "Load captive nuts with the C-retainer removed; reuse the existing power-module nut loading sequence before fastening that module."
+}

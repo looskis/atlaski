@@ -1,0 +1,87 @@
+{
+  "Router": {
+    "construction": "Separate vented cartridge and continuous rear curve with concealed underside flange",
+    "upright_antennas": true,
+    "front_allocation_mm": 44.45,
+    "source_cradle_translation_from_v1_reference_coordinates_mm": [
+      0,
+      -4,
+      1.5
+    ],
+    "vent_pattern": "Preserved from supplied STL, two rows of long round-ended slots",
+    "body_seat_floor_z_mm": 7.025,
+    "reference_front_aperture_bounds_mm": [
+      40.6,
+      10.025,
+      146.2,
+      37.425
+    ],
+    "mounting_hardware": {
+      "M3x8_countersunk": 2,
+      "ordinary_M3_nut": 2
+    },
+    "device_retention": "Front aperture and curved rear lip. Compliance and actual holding force require trial print; no prescribed preload.",
+    "service": "Load the two nuts before the router. Seat router in tray, fit curve behind it and attach with two underside M3x6 screws. Release curve before removing router. Trial fit required.",
+    "antenna_validation": "Open space above/beside reference holder. No exact hinge or antenna CAD supplied; no measured antenna sweep claim.",
+    "rear_curve": {
+      "source": "../network-mounts-v3/reference/beryl-wall.stl",
+      "reference_end": "Rounded two-tab end, mapped to rear as clarified by user",
+      "inner_radius_mm": 16,
+      "outer_radius_mm": 18.4,
+      "wall_mm": 2.4,
+      "tip_radius_mm": 1.2,
+      "wrap_degrees": 155,
+      "span_mm": 71.8,
+      "center_yz_mm": [
+        60,
+        23.02499923706055
+      ],
+      "source_profile": "Concentric circular radii reconstructed analytically; original interrupted tabs replaced by a continuous curve.",
+      "hardware_added": "2 M3x6 countersunk screws + 2 ordinary M3 nuts",
+      "separate_grip_part": true,
+      "fit_status": "Design candidate; actual Beryl body and antenna model absent.",
+      "root_seam_clearance_mm": 0.2,
+      "joint": "Fixed position, two underside countersunk screws into top-loaded tray nuts",
+      "print_orientation": "Flat X end on bed; curvature lies in layer plane"
+    }
+  },
+  "Switch": {
+    "nominal_device_mm": [
+      158,
+      101,
+      29
+    ],
+    "cavity_mm": [
+      158.8,
+      101.6,
+      29.8
+    ],
+    "body_bottom": 7.325000000000001,
+    "body_front": -3.6,
+    "rear_clearance_mm": 0.6,
+    "source": "User corrected GS308E dimensions",
+    "fasteners": {
+      "M3x12_countersunk": 16,
+      "M3x8_countersunk": 2,
+      "M3_nuts": 18
+    },
+    "front_service": "Remove two M3x8 screws and flush retainer, then withdraw device. Disconnect cables first."
+  },
+  "JetKVM": {
+    "holder_source": "Solid 14 of supplied JetKVM 1U Rackmount.step, unchanged except rigid transform",
+    "front_aperture": "Exact wire from first device aperture of six-device source panel (solid 7)",
+    "original_mount_center_x": 53.437,
+    "new_mount_center_x": 201.3,
+    "holder_bounds_mm": [
+      166.11359083769528,
+      -1.2582856978582413e-10,
+      17.312859644503128,
+      236.20782995108323,
+      86.4919126481751,
+      42.85214027074767
+    ],
+    "hardware": "Original 2 M3 inserts, 2 M3x8 button heads, 2 M2x16 attachment screws. Geometry inherited; verify insert SKU and device revision.",
+    "M3_head_seat_y": -3.2,
+    "front_service": "Unbolt holder from face and access device attachment from above/back; unlike router/switch this follows original JetKVM bracket."
+  }
+}

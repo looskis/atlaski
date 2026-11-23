@@ -1,0 +1,24 @@
+{
+  "status": "PROTOTYPE \u2014 not promoted to current",
+  "question": "Can a continuous front use independent rear-release retainers with unchanged printed carrier and enclosures?",
+  "CB": 55.287499999999994,
+  "CT": 190.2875,
+  "centres": [
+    59.0,
+    129.0,
+    199.0
+  ],
+  "power_pivot_local_mm": [
+    25.0,
+    145.0,
+    6.0
+  ],
+  "lever_angle_deg": -2.1377543138241633,
+  "lever_finger_travel_mm": 0.7833461000485711,
+  "module_shift_rearward_mm": 6,
+  "stop_height_increase_mm": 0.1720695850643028,
+  "cassette_axial_clearance_mm": 0.15,
+  "rear_gate_screws": "2 M3x8 countersunk and two measured plain M3 nuts per Mac",
+  "retainer_open_side": "right viewed in world X; service path to be checked",
+  "active_print_files_changed": false
+}

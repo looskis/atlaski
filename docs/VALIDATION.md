@@ -1,0 +1,19 @@
+# Validation and limitations
+
+`validation/release-checks.json` records the current packaging checks. `validation/baseline/` preserves the earlier design checks; `validation/master-links.json` records the mapping from existing assembly geometry to the consolidated print masters.
+
+The cleanup preserves all 29 selected STL files byte-for-byte, including the current front-release rear portal and power lever. The original 13 shared/front-release 3MF plates are preserved. Five new unsliced rear-release plates arrange the existing rear-release meshes. Both complete assemblies are regenerated from the same solid masters used by their print parts.
+
+Release validation checks STL closure, solid validity, print orientation and master/mesh surface dimensions and volume; plate geometry and quantities; both complete STEP/native exports; all 57 printed instances per option; documentation links; and known private paths/metadata. Whole-assembly STEP volume tolerance is 0.01%, allowing numerical integration variation in detailed reference-device geometry; printed-solid export tolerance is 0.005%, with individual part dimensions also checked within 0.001 mm. Surface bounds are measured from tessellated faces because the JetKVM reference contains trimmed spline control points outside its physical boundary. Plate volumes are calculated in double precision around their centers to avoid translation-dependent mesh rounding. See the report for actual differences and thresholds.
+
+Earlier recorded checks cover rear-release collision, retainer removal, nut insertion and driver access, and the front-release power-actuator interface. Those checks are evidence about the recorded geometry; they are not a new structural analysis or physical qualification. Baseline JSON records can contain historical relative filenames that now live in the local archive. They are not active build dependencies.
+
+## Still requiring physical verification
+
+- Printer/material behavior at the measured enclosure's 0.10 mm total nominal clearance.
+- Approximately 1 mm power-button travel, comfortable actuation force and reliable release.
+- Fastener fit with actual hardware, especially assumed countersink angle, network nuts and extrusion T-nuts.
+- Load capacity, long-term creep, cable bend radii, antenna clearance and Beryl retention force.
+- Rear-release service access with real cables and populated neighboring equipment.
+
+The rear-release option remains a prototype. The front-release option is the current printing design, not a claim that a complete six-Mac rack has passed physical testing. Keep the small actuator parts replaceable and test one position before duplicating them.

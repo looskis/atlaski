@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "portal_changes_limited_to_six_attachment_holes_and_nut_pockets": true,
+  "interface_revision": "two-hole-module-v1",
+  "tuning_variants_leave_portal_unchanged": [
+    {
+      "tuning_changes": {
+        "nose_height_offset_mm": 0.4
+      },
+      "portal_symmetric_difference_mm3": 0.0
+    },
+    {
+      "tuning_changes": {
+        "pivot_y_offset_mm": 1.0,
+        "pivot_z_offset_mm": 0.5,
+        "stop_height_offset_mm": 0.3
+      },
+      "portal_symmetric_difference_mm3": 0.0
+    }
+  ],
+  "variants_are_dependency_tests_not_validated_alternative_levers": true
+}

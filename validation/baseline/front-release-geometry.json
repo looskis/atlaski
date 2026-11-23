@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "exact_CAD_checks": 275,
+  "problems": [],
+  "positive_stop_verified": true,
+  "all_six_bays_checked": true,
+  "portal_only_change": "six module mounting holes and captive nut pockets",
+  "replaceable_pivot_and_stop": true,
+  "existing_enclosure_and_panels_unchanged": true,
+  "body_button_recess_is_reference_only": true,
+  "physical_fit_validated": false
+}

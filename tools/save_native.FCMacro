@@ -1,0 +1,35 @@
+import sys
+import FreeCAD as A,FreeCADGui as G,Part,json,os,traceback
+from pathlib import Path
+ROOT=Path(os.environ['ATLASKI_PROJECT_ROOT']);V=A.Vector
+sys.path.insert(0,str(ROOT/'tools'))
+from cad_runtime import load_entry
+try:
+ for opt in ['front-release','rear-release']:
+  manifest=json.loads((ROOT/f'options/{opt}/assembly.json').read_text());d=A.newDocument(opt.replace('-','_'));d.Label='Atlaski / '+opt;groups={};vis=[]
+  for e in manifest:
+   q=load_entry(e);q.translate(V(0,0,e['z_offset_mm']))
+   group=('Lower' if e['instance'].startswith('Lower_') else 'Upper' if e['instance'].startswith('Upper_') else 'Shared')+'_'+e['group']
+   if group not in groups:groups[group]=d.addObject('App::DocumentObjectGroup',group)
+   o=d.addObject('Part::Feature',e['instance']);o.Label=e['instance'];o.Shape=q;groups[group].addObject(o);o.ViewObject.ShapeColor=tuple(e['color']);o.ViewObject.DisplayMode='Shaded' if 'VentedCartridge' in e['name'] else 'Flat Lines';o.ViewObject.Visibility=e['visible']
+   if e['visible']:vis.append(q)
+  note=d.addObject('Spreadsheet::Sheet','BuildNotes')
+  rows=[('Option',opt),('Layout','Six Macs; two 3.5U rows. Front Beryl/JetKVM and rear GS308E share the top 1U.'),('Fit','Measured Mac 127.07 x 127.07 x 43.09 mm; nominal total enclosure clearance 0.10 mm.'),('Compatibility','Use panels, power lever and pivot module from this option only. Shared parts work with both.'),('Status','CAD checked; physical fit and strength unverified. Rear-release remains a prototype.'),('Sources','See docs/SOURCES.md. Device and extrusion references are included in assembly CAD.'),('Editing','Direct-edit solid masters; no full parametric feature history. See source/README.md.')]
+  for i,(a,b) in enumerate(rows,1):note.set('A'+str(i),a);note.set('B'+str(i),b)
+  note.setColumnWidth('A',145);note.setColumnWidth('B',950)
+  if hasattr(d,'CreatedBy'):d.CreatedBy='Atlaski project'
+  if hasattr(d,'Company'):d.Company=''
+  d.recompute();cam=A.Rotation(V(1,1,0),V(-1,1,2),V(1,-1,1),'ZXY');center=Part.makeCompound(vis).BoundBox.Center;p=center+cam.multVec(V(0,0,1000));ax=cam.Axis
+  G.activeDocument().activeView().setCamera('#Inventor V2.1 ascii\nOrthographicCamera {\n'+f'position {p.x} {p.y} {p.z}\norientation {ax.x} {ax.y} {ax.z} {cam.Angle}\nnearDistance 1\nfarDistance 2500\nfocalDistance 1000\nheight 570\n'+'}\n')
+  d.saveAs(str(ROOT/f'options/{opt}/cad/complete-rack.FCStd'));A.closeDocument(d.Name)
+ # One portable native document for every unique printed solid.
+ d=A.newDocument('PrintableSolids');d.Label='Atlaski / unique printable solids'
+ for e in json.loads((ROOT/'source/parts.json').read_text()):
+  q=Part.Shape();q.read(str(ROOT/e['master']));o=d.addObject('Part::Feature',e['id'].replace('-','_'));o.Label=e['id'];o.Shape=q;o.ViewObject.Visibility=e['id']=='shared-BaseShoe'
+ if hasattr(d,'CreatedBy'):d.CreatedBy='Atlaski project'
+ d.recompute()
+ G.activeDocument().activeView().setCamera('#Inventor V2.1 ascii\nOrthographicCamera { position 67 67 600 orientation 0 0 1 0 nearDistance 1 farDistance 1500 focalDistance 600 height 190 }')
+ d.saveAs(str(ROOT/'shared/cad/printable-solids.FCStd'));A.closeDocument(d.Name)
+ os._exit(0)
+except Exception:
+ (ROOT/'validation/native-error.txt').write_text(traceback.format_exc());os._exit(1)

@@ -1,0 +1,22 @@
+{
+  "units": "mm",
+  "row_z_offsets": [
+    -17.8,
+    137.775
+  ],
+  "canonical_row_z": 45,
+  "frame_outside_mm": [
+    258,
+    200,
+    410
+  ],
+  "frame_inside_mm": [
+    218,
+    160,
+    370
+  ],
+  "row_allocation_u": 3.5,
+  "top_network_u": 1,
+  "total_u": 8,
+  "shared_network_orientation": "Beryl and JetKVM front, GS308E rear"
+}

@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "exact_collision_checks": 725,
+  "issues": [],
+  "service_paths": [
+    {
+      "row": "lower",
+      "bay": 1,
+      "conservative_rear_sweep_mm": 220,
+      "old_portal_overlap_mm3": 1287.2490301108733,
+      "retainer_rearward_stage_mm": 80,
+      "retainer_sideways_stage_mm": 60
+    },
+    {
+      "row": "lower",
+      "bay": 2,
+      "conservative_rear_sweep_mm": 220,
+      "old_portal_overlap_mm3": 1287.2490301108796,
+      "retainer_rearward_stage_mm": 80,
+      "retainer_sideways_stage_mm": 60
+    },
+    {
+      "row": "lower",
+      "bay": 3,
+      "conservative_rear_sweep_mm": 220,
+      "old_portal_overlap_mm3": 1287.249030110879,
+      "retainer_rearward_stage_mm": 80,
+      "retainer_sideways_stage_mm": 60
+    },
+    {
+      "row": "upper",
+      "bay": 1,
+      "conservative_rear_sweep_mm": 220,
+      "old_portal_overlap_mm3": 1287.2490301108733,
+      "retainer_rearward_stage_mm": 80,
+      "retainer_sideways_stage_mm": 60
+    },
+    {
+      "row": "upper",
+      "bay": 2,
+      "conservative_rear_sweep_mm": 220,
+      "old_portal_overlap_mm3": 1287.2490301108796,
+      "retainer_rearward_stage_mm": 80,
+      "retainer_sideways_stage_mm": 60
+    },
+    {
+      "row": "upper",
+      "bay": 3,
+      "conservative_rear_sweep_mm": 220,
+      "old_portal_overlap_mm3": 1287.249030110879,
+      "retainer_rearward_stage_mm": 80,
+      "retainer_sideways_stage_mm": 60
+    }
+  ],
+  "front_and_rear_retention_checked": true,
+  "active_distribution_files_unchanged": 69,
+  "physical_fit_verified": false,
+  "full_live_cable_routing_verified": false,
+  "strength_verified": false
+}

@@ -1,0 +1,54 @@
+{
+  "parts": {
+    "RouterVentedCartridge": {
+      "single_valid_solid": true,
+      "closed_connected_mesh": true,
+      "no_mesh_self_intersections": true,
+      "print_bounds_mm": [
+        136.0,
+        42.10000228881836,
+        78.0
+      ],
+      "bed_contact_mm2": 2842.731349748776
+    },
+    "RouterRearCurve": {
+      "single_valid_solid": true,
+      "closed_connected_mesh": true,
+      "no_mesh_self_intersections": true,
+      "print_bounds_mm": [
+        38.988399505615234,
+        29.39923095703125,
+        71.80000305175781
+      ],
+      "bed_contact_mm2": 164.91898419006225
+    }
+  },
+  "unchanged_parts": [
+    "SwitchLeftX",
+    "SwitchRightX",
+    "SwitchBottomX",
+    "SwitchTopX",
+    "SwitchRearPortal",
+    "SwitchRetainer",
+    "SwitchFacade",
+    "SharedFacade",
+    "JetReferenceHolder"
+  ],
+  "overlap_volumes_mm3": {
+    "tray_curve_overlap": 0.0,
+    "tray_hardware_overlap": 0.0,
+    "curve_hardware_overlap": 0.0,
+    "tray_facade_overlap": 0.0,
+    "missing_V4_curve_volume": 0.0
+  },
+  "joint": {
+    "top_nut_loading": true,
+    "underside_driver_access_with_cartridge_removed": true,
+    "M3x6_countersunk_screws": 2,
+    "M3_nuts": 2,
+    "nominal_tip_clearance_below_router_seat_mm": 0.2,
+    "fixed_joint_not_adjustable": true,
+    "root_seam_mm": 0.2
+  },
+  "fit_status": "Geometry only. Actual printed joint fit, router fit, holding tension and strength unverified."
+}

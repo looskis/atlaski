@@ -1,0 +1,70 @@
+{
+  "pivot_mm": [
+    25.0,
+    139.0,
+    6.0
+  ],
+  "tip_mm": [
+    15.619530195104023,
+    111.53368854639798,
+    5.653464430164437
+  ],
+  "rest_gap_mm": 0.25,
+  "tip_lift_mm": 1.25,
+  "button_press_mm": 1.0,
+  "angle_degrees": -2.6033915142512334,
+  "finger_travel_mm": 0.9538645243029907,
+  "new_parts_per_row": "1 portal + 3 levers + 3 replaceable pivot modules; 3 M3x16 and 6 M3x8 countersunk screws + 12 measured plain M3 nuts",
+  "enclosure_unchanged": true,
+  "carrier_panels_unchanged": true,
+  "portal_change": "Six 3.4 mm attachment holes and captive-nut entries; pivot and stop removed from portal",
+  "physical_fit_validated": false,
+  "module_interface": {
+    "revision": "two-hole-module-v1",
+    "description": "Fixed rear-portal interface. Lever tuning must not change these dimensions.",
+    "attachment_x_mm": [
+      18.0,
+      32.0
+    ],
+    "attachment_z_mm": -7.8,
+    "portal_front_y_mm": 135.0,
+    "portal_rear_y_mm": 141.0,
+    "hole_diameter_mm": 3.4,
+    "module_rear_y_mm": 144.0,
+    "module_attachment_screw_length_mm": 8.0,
+    "nut_front_y_mm": 136.8,
+    "nut_pocket_front_y_mm": 136.6,
+    "nut_pocket_depth_mm": 2.67,
+    "nut_pocket_AF_mm": 5.75
+  },
+  "replaceable_part_tuning": {
+    "description": "Only affects replaceable parts; never the portal interface.",
+    "pivot_y_offset_mm": 0.0,
+    "pivot_z_offset_mm": 0.0,
+    "nose_height_offset_mm": 0.0,
+    "stop_height_offset_mm": 0.0
+  },
+  "pivot_hardware": {
+    "source": "rack-xbrace-v8/hardware.json",
+    "head_diameter_mm": 5.82,
+    "countersink_angle_assumed_deg": 90,
+    "screw_length_mm": 16,
+    "screw_length_reference": "overall including countersunk head",
+    "head_depth_mm": 1.4100000000000004,
+    "head_face_recess_mm": 0.15,
+    "seat_diameter_mm": 6.12,
+    "support_bore_mm": 3.2,
+    "lever_bore_mm": 3.3,
+    "nut_AF_mm": 5.45,
+    "nut_thickness_mm": 2.27,
+    "nuts_per_lever": 2,
+    "nut_inner_face_x_mm": 28.8,
+    "screw_tip_x_mm": 34.15,
+    "tip_past_outer_nut_mm": 0.8099999999999952,
+    "nominal_axial_float_mm": 0.8,
+    "lever_to_inner_nut_gap_mm": 0.3,
+    "support_to_lever_gap_mm": 0.5,
+    "locking": "Jam the two plain nuts against each other without clamping the lever",
+    "threads_modeled": false
+  }
+}

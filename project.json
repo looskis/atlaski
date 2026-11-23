@@ -1,0 +1,20 @@
+{
+  "name": "Atlaski",
+  "format_version": 1,
+  "release": "2026-11-22-two-options",
+  "units": "mm",
+  "sharing_status": "published design candidate; third-party attribution and license verification pending",
+  "options": [
+    "front-release",
+    "rear-release"
+  ],
+  "rear_release_status": "prototype",
+  "print_count_per_complete_option": 57,
+  "license": {
+    "original_cad_and_docs": "CC-BY-4.0",
+    "original_scripts": "MIT",
+    "third_party": "unresolved; see docs/SOURCES.md"
+  },
+  "slug": "atlaski",
+  "repository": "https://github.com/looskis/atlaski"
+}
