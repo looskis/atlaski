@@ -1,0 +1,150 @@
+{
+  "status": "passed",
+  "plate": "LeverAndTwoPieceMount-three-sets-compact-unsliced.3mf",
+  "bed_mm": [
+    270.0,
+    270.0
+  ],
+  "sets": 3,
+  "objects": 9,
+  "footprint_mm": [
+    90.0,
+    81.59999895095825
+  ],
+  "minimum_bbox_gap_mm": 8.0,
+  "reserved_brim_width_mm": 3,
+  "print_sequence": "by layer",
+  "geometry_unchanged": true,
+  "only_xy_translation_and_z_rotation": true,
+  "source_sha256": {
+    "options/front-release/alternatives/hole-up-lever/HoleUpLever.stl": "1e7706b830f6a2c1cf8ac0a094a0373b39629b2d3e22d1fcc9482c56f032714b",
+    "options/front-release/alternatives/two-piece-pivot/AdapterPlate.stl": "783be91c73c94809aaae9c477518f6e8c90e0df4185c31296e7bcbf8508c532b",
+    "options/front-release/alternatives/two-piece-pivot/PivotCheek.stl": "938da522af71e856be16e98d04a1ac6740f6db57def46ee4d39d215820c328cc"
+  },
+  "candidate_count": 336,
+  "method": "Compare exact closed tours through per-part slice bounding-box centers at 15 heights, weighted by height intervals. These are travel proxies, not actual slicer toolpaths or time estimates.",
+  "baseline": "Three copies of the existing one-set layout spaced at 60 mm along X.",
+  "baseline_footprint_mm": [
+    169.0,
+    54.278297739539994
+  ],
+  "baseline_weighted_centroid_tour_mm": 335.4218705446484,
+  "optimized_weighted_centroid_tour_mm": 182.6185121143288,
+  "proxy_reduction_percent": 45.55557399468374,
+  "sample_heights_mm": [
+    0.1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "baseline_layer_tours_mm": [
+    346.2838246022809,
+    346.44592158229176,
+    346.6011975458871,
+    346.7822106354511,
+    367.0981959509334,
+    383.59567699400975,
+    384.25438947107693,
+    384.9259120112515,
+    389.16678654948214,
+    389.8673491271944,
+    325.2631214744762,
+    324.8432669811489,
+    240.0,
+    240.0,
+    240.0
+  ],
+  "optimized_layer_tours_mm": [
+    231.72300885974158,
+    231.6459061038007,
+    231.5861662083734,
+    231.52869672080817,
+    220.7962521185881,
+    216.32679183714575,
+    216.38973395604933,
+    216.46008839138838,
+    216.26724697996409,
+    216.32309007628214,
+    191.3664488468592,
+    191.95044899370214,
+    58.4513243927521,
+    58.4513243927521,
+    58.4513243927521
+  ],
+  "placements": [
+    {
+      "part": "AdapterPlate",
+      "copy": 3,
+      "x": 90.0,
+      "y": 94.20000052452087,
+      "rotation_z_deg": 0
+    },
+    {
+      "part": "PivotCheek",
+      "copy": 3,
+      "x": 90.0,
+      "y": 118.99999976158142,
+      "rotation_z_deg": 90
+    },
+    {
+      "part": "AdapterPlate",
+      "copy": 1,
+      "x": 90.0,
+      "y": 143.79999899864197,
+      "rotation_z_deg": 0
+    },
+    {
+      "part": "AdapterPlate",
+      "copy": 2,
+      "x": 122.0,
+      "y": 162.79999947547913,
+      "rotation_z_deg": 0
+    },
+    {
+      "part": "HoleUpLever",
+      "copy": 2,
+      "x": 122.0,
+      "y": 148.19999957084656,
+      "rotation_z_deg": 90
+    },
+    {
+      "part": "HoleUpLever",
+      "copy": 3,
+      "x": 123.0,
+      "y": 133.599999666214,
+      "rotation_z_deg": 90
+    },
+    {
+      "part": "HoleUpLever",
+      "copy": 1,
+      "x": 123.0,
+      "y": 118.99999976158142,
+      "rotation_z_deg": 90
+    },
+    {
+      "part": "PivotCheek",
+      "copy": 2,
+      "x": 155.0,
+      "y": 94.20000052452087,
+      "rotation_z_deg": 90
+    },
+    {
+      "part": "PivotCheek",
+      "copy": 1,
+      "x": 122.0,
+      "y": 94.20000052452087,
+      "rotation_z_deg": 90
+    }
+  ]
+}

@@ -1,0 +1,1494 @@
+{
+  "status": "prototype_geometry_checks_only",
+  "material_intent": "PLA; not physically qualified",
+  "parts": {
+    "FlexureAdapter": {
+      "dimensions_mm": [
+        24.0,
+        13.0,
+        11.0
+      ],
+      "bed_contact_mm2": 293.841594462251
+    },
+    "FlexureCartridge": {
+      "dimensions_mm": [
+        17.900000000000002,
+        66.27829813255104,
+        14.692416050614494
+      ],
+      "bed_contact_mm2": 254.5418874410425
+    }
+  },
+  "leaf": {
+    "web_mm": 0.8,
+    "width_mm": 7.0,
+    "root_to_arm_length_mm": 6.1,
+    "root_fillet_radius_mm": 0.6,
+    "thin_span_mm": 4.9,
+    "nominal_constant_curvature_strain_percent": 0.40533537294881133,
+    "short_span_rotation_strain_estimate_percent": 0.5046011785689283,
+    "warning": "Small-angle screening estimates only; no force, fatigue, creep or stress-concentration qualification."
+  },
+  "virtual_pivot_mm": [
+    25.0,
+    148.0,
+    5.25
+  ],
+  "nominal_angle_deg": -3.541660938992533,
+  "nominal_tip_lift_mm": 2.25,
+  "previous_tip_lift_mm": 1.25,
+  "extra_tip_travel_mm": 1.0,
+  "stop_lowered_mm": 0.7403884065312045,
+  "only_geometry_change": "Lower cartridge stop; moving arm, raised nose, leaf and adapter unchanged",
+  "nose_increase_mm": 1.0,
+  "stop_top_mm": 6.63473888374419,
+  "hardware": "Two existing M3x8 cage screws; one M3x12 static cartridge screw and one measured M3 nut. No pivot screw or pivot nuts.",
+  "local_motion_poses": 41,
+  "rack_exact_checks": 1968,
+  "rack_violations": [],
+  "reference_device_intersections": [
+    {
+      "pose": 0,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 0.01524657284629463
+    },
+    {
+      "pose": 0,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 0.015246572846295797
+    },
+    {
+      "pose": 0,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 0.015246572846287174
+    },
+    {
+      "pose": 0,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 0.01524657284629896
+    },
+    {
+      "pose": 0,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 0.015246572846296824
+    },
+    {
+      "pose": 0,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 0.015246572846286745
+    },
+    {
+      "pose": 1,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 0.06912825618623833
+    },
+    {
+      "pose": 1,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 0.06912825618623947
+    },
+    {
+      "pose": 1,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 0.06912825618624806
+    },
+    {
+      "pose": 1,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 0.06912825618622025
+    },
+    {
+      "pose": 1,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 0.06912825618623882
+    },
+    {
+      "pose": 1,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 0.06912825618623279
+    },
+    {
+      "pose": 3,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 0.2891246958327142
+    },
+    {
+      "pose": 3,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 0.28912469583269634
+    },
+    {
+      "pose": 3,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 0.28912469583266315
+    },
+    {
+      "pose": 3,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 0.28912469583270967
+    },
+    {
+      "pose": 3,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 0.28912469583270384
+    },
+    {
+      "pose": 3,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 0.2891246958326494
+    },
+    {
+      "pose": 4,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 0.45301894183960456
+    },
+    {
+      "pose": 4,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 0.45301894183963964
+    },
+    {
+      "pose": 4,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 0.45301894183956204
+    },
+    {
+      "pose": 4,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 0.4530189418395916
+    },
+    {
+      "pose": 4,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 0.45301894183965663
+    },
+    {
+      "pose": 4,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 0.4530189418395447
+    },
+    {
+      "pose": 5,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 0.651346684428549
+    },
+    {
+      "pose": 5,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 0.6513466844286063
+    },
+    {
+      "pose": 5,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 0.651346684428503
+    },
+    {
+      "pose": 5,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 0.6513466844285772
+    },
+    {
+      "pose": 5,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 0.6513466844285964
+    },
+    {
+      "pose": 5,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 0.6513466844284882
+    },
+    {
+      "pose": 6,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 0.882978008022052
+    },
+    {
+      "pose": 6,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 0.8829780080220547
+    },
+    {
+      "pose": 6,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 0.8829780080219898
+    },
+    {
+      "pose": 6,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 0.8829780080220542
+    },
+    {
+      "pose": 6,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 0.8829780080220327
+    },
+    {
+      "pose": 6,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 0.8829780080220133
+    },
+    {
+      "pose": 7,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 1.1467909633526845
+    },
+    {
+      "pose": 7,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 1.146790963352724
+    },
+    {
+      "pose": 7,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 1.1467909633526467
+    },
+    {
+      "pose": 7,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 1.1467909633526503
+    },
+    {
+      "pose": 7,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 1.1467909633527515
+    },
+    {
+      "pose": 7,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 1.1467909633526399
+    },
+    {
+      "pose": 8,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 1.4416648044502445
+    },
+    {
+      "pose": 8,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 1.4416648044502323
+    },
+    {
+      "pose": 8,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 1.4416648044501899
+    },
+    {
+      "pose": 8,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 1.441664804450117
+    },
+    {
+      "pose": 8,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 1.4416648044502192
+    },
+    {
+      "pose": 8,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 1.4416648044501914
+    },
+    {
+      "pose": 9,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 1.7664699307244702
+    },
+    {
+      "pose": 9,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 1.766469930724519
+    },
+    {
+      "pose": 9,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 1.766469930724372
+    },
+    {
+      "pose": 9,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 1.7664699307244396
+    },
+    {
+      "pose": 9,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 1.7664699307244585
+    },
+    {
+      "pose": 9,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 1.7664699307243614
+    },
+    {
+      "pose": 10,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 2.1200812843191152
+    },
+    {
+      "pose": 10,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 2.12008128431899
+    },
+    {
+      "pose": 10,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 2.1200812843189847
+    },
+    {
+      "pose": 10,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 2.1200812843191064
+    },
+    {
+      "pose": 10,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 2.1200812843190566
+    },
+    {
+      "pose": 10,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 2.1200812843188968
+    },
+    {
+      "pose": 11,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 2.501378442178254
+    },
+    {
+      "pose": 11,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 2.501378442178281
+    },
+    {
+      "pose": 11,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 2.5013784421782184
+    },
+    {
+      "pose": 11,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 2.50137844217822
+    },
+    {
+      "pose": 11,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 2.501378442178201
+    },
+    {
+      "pose": 11,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 2.5013784421782144
+    },
+    {
+      "pose": 12,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 2.9092261082257416
+    },
+    {
+      "pose": 12,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 2.9092261082257327
+    },
+    {
+      "pose": 12,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 2.9092261082256625
+    },
+    {
+      "pose": 12,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 2.9092261082258077
+    },
+    {
+      "pose": 12,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 2.909226108225797
+    },
+    {
+      "pose": 12,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 2.909226108225643
+    },
+    {
+      "pose": 13,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 3.342388850590821
+    },
+    {
+      "pose": 13,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 3.342388850590846
+    },
+    {
+      "pose": 13,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 3.3423888505907415
+    },
+    {
+      "pose": 13,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 3.3423888505908184
+    },
+    {
+      "pose": 13,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 3.342388850590951
+    },
+    {
+      "pose": 13,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 3.3423888505905954
+    },
+    {
+      "pose": 14,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 3.7923842823168945
+    },
+    {
+      "pose": 14,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 3.7923842823168066
+    },
+    {
+      "pose": 14,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 3.7923842823165748
+    },
+    {
+      "pose": 14,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 3.792384282316909
+    },
+    {
+      "pose": 14,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 3.79238428231682
+    },
+    {
+      "pose": 14,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 3.7923842823166107
+    },
+    {
+      "pose": 15,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 4.245451761246624
+    },
+    {
+      "pose": 15,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 4.245451761246725
+    },
+    {
+      "pose": 15,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 4.24545176124669
+    },
+    {
+      "pose": 15,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 4.245451761246615
+    },
+    {
+      "pose": 15,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 4.245451761246683
+    },
+    {
+      "pose": 15,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 4.245451761246615
+    },
+    {
+      "pose": 16,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 4.698524722576577
+    },
+    {
+      "pose": 16,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 4.698524722576608
+    },
+    {
+      "pose": 16,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 4.698524722576653
+    },
+    {
+      "pose": 16,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 4.69852472257669
+    },
+    {
+      "pose": 16,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 4.69852472257671
+    },
+    {
+      "pose": 16,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 4.698524722576675
+    },
+    {
+      "pose": 17,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 5.151607444143789
+    },
+    {
+      "pose": 17,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 5.151607444143834
+    },
+    {
+      "pose": 17,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 5.15160744414386
+    },
+    {
+      "pose": 17,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 5.151607444143771
+    },
+    {
+      "pose": 17,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 5.1516074441438064
+    },
+    {
+      "pose": 17,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 5.151607444143835
+    },
+    {
+      "pose": 18,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 5.604699960399101
+    },
+    {
+      "pose": 18,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 5.604699960399092
+    },
+    {
+      "pose": 18,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 5.604699960398789
+    },
+    {
+      "pose": 18,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 5.604699960399108
+    },
+    {
+      "pose": 18,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 5.604699960399097
+    },
+    {
+      "pose": 18,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 5.60469996039888
+    },
+    {
+      "pose": 19,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 6.057808347872363
+    },
+    {
+      "pose": 19,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 6.057808347872381
+    },
+    {
+      "pose": 19,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 6.05780834787247
+    },
+    {
+      "pose": 19,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 6.057808347872379
+    },
+    {
+      "pose": 19,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 6.057808347872348
+    },
+    {
+      "pose": 19,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 6.057808347872431
+    },
+    {
+      "pose": 20,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 6.510927250439417
+    },
+    {
+      "pose": 20,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 6.510927250439447
+    },
+    {
+      "pose": 20,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 6.510927250439238
+    },
+    {
+      "pose": 20,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 6.5109272504394085
+    },
+    {
+      "pose": 20,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 6.51092725043938
+    },
+    {
+      "pose": 20,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 6.510927250439311
+    },
+    {
+      "pose": 21,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 6.96406644022618
+    },
+    {
+      "pose": 21,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 6.96406644022626
+    },
+    {
+      "pose": 21,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 6.964066440226042
+    },
+    {
+      "pose": 21,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 6.964066440226185
+    },
+    {
+      "pose": 21,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 6.964066440226199
+    },
+    {
+      "pose": 21,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 6.96406644022607
+    },
+    {
+      "pose": 22,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 7.417223799056975
+    },
+    {
+      "pose": 22,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 7.417223799057014
+    },
+    {
+      "pose": 22,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 7.417223799056963
+    },
+    {
+      "pose": 22,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 7.417223799056934
+    },
+    {
+      "pose": 22,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 7.4172237990569085
+    },
+    {
+      "pose": 22,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 7.417223799056853
+    },
+    {
+      "pose": 23,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 7.904685081883931
+    },
+    {
+      "pose": 23,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 7.904685081883744
+    },
+    {
+      "pose": 23,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 7.904685081883566
+    },
+    {
+      "pose": 23,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 7.904685081883964
+    },
+    {
+      "pose": 23,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 7.9046850818837004
+    },
+    {
+      "pose": 23,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 7.904685081883626
+    },
+    {
+      "pose": 24,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 8.51194154783332
+    },
+    {
+      "pose": 24,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 8.511941547833493
+    },
+    {
+      "pose": 24,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 8.511941547833315
+    },
+    {
+      "pose": 24,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 8.511941547833207
+    },
+    {
+      "pose": 24,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 8.51194154783348
+    },
+    {
+      "pose": 24,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 8.51194154783331
+    },
+    {
+      "pose": 25,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 9.460532371984357
+    },
+    {
+      "pose": 25,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 9.460532371984126
+    },
+    {
+      "pose": 25,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 9.460532371984076
+    },
+    {
+      "pose": 25,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 9.460532371984307
+    },
+    {
+      "pose": 25,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 9.460532371984064
+    },
+    {
+      "pose": 25,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 9.460532371984103
+    },
+    {
+      "pose": 26,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 10.883910461150466
+    },
+    {
+      "pose": 26,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 10.883910461150833
+    },
+    {
+      "pose": 26,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 10.883910461149599
+    },
+    {
+      "pose": 26,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 10.883910461150332
+    },
+    {
+      "pose": 26,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 10.883910461150816
+    },
+    {
+      "pose": 26,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 10.883910461149824
+    },
+    {
+      "pose": 27,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 12.786853699468846
+    },
+    {
+      "pose": 27,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 12.786853699468598
+    },
+    {
+      "pose": 27,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 12.78685369946759
+    },
+    {
+      "pose": 27,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 12.786853699468708
+    },
+    {
+      "pose": 27,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 12.786853699468432
+    },
+    {
+      "pose": 27,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 12.786853699467887
+    },
+    {
+      "pose": 28,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 15.165042515579707
+    },
+    {
+      "pose": 28,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 15.165042515580545
+    },
+    {
+      "pose": 28,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 15.165042515579612
+    },
+    {
+      "pose": 28,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 15.165042515579774
+    },
+    {
+      "pose": 28,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 15.16504251558036
+    },
+    {
+      "pose": 28,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 15.165042515579557
+    },
+    {
+      "pose": 29,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 17.993390032973025
+    },
+    {
+      "pose": 29,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 17.993390032973156
+    },
+    {
+      "pose": 29,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 17.993390032971224
+    },
+    {
+      "pose": 29,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 17.99339003297311
+    },
+    {
+      "pose": 29,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 17.993390032972968
+    },
+    {
+      "pose": 29,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 17.99339003297143
+    },
+    {
+      "pose": 30,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 21.317215191133823
+    },
+    {
+      "pose": 30,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 21.31721519113356
+    },
+    {
+      "pose": 30,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 21.317215191132597
+    },
+    {
+      "pose": 30,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 21.31721519113385
+    },
+    {
+      "pose": 30,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 21.31721519113356
+    },
+    {
+      "pose": 30,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 21.31721519113228
+    },
+    {
+      "pose": 31,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 25.158967038389278
+    },
+    {
+      "pose": 31,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 25.15896703839021
+    },
+    {
+      "pose": 31,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 25.15896703838817
+    },
+    {
+      "pose": 31,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 25.15896703838941
+    },
+    {
+      "pose": 31,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 25.158967038389918
+    },
+    {
+      "pose": 31,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 25.15896703838774
+    },
+    {
+      "pose": 32,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 29.444073004579245
+    },
+    {
+      "pose": 32,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 29.444073004580797
+    },
+    {
+      "pose": 32,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 29.44407300457746
+    },
+    {
+      "pose": 32,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 29.444073004579266
+    },
+    {
+      "pose": 32,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 29.4440730045808
+    },
+    {
+      "pose": 32,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 29.44407300457775
+    },
+    {
+      "pose": 33,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 34.10012287443601
+    },
+    {
+      "pose": 33,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 34.100122874435634
+    },
+    {
+      "pose": 33,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 34.10012287443386
+    },
+    {
+      "pose": 33,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 34.10012287443583
+    },
+    {
+      "pose": 33,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 34.10012287443547
+    },
+    {
+      "pose": 33,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 34.100122874434035
+    },
+    {
+      "pose": 34,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 38.99042641210214
+    },
+    {
+      "pose": 34,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 38.99042641210205
+    },
+    {
+      "pose": 34,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 38.99042641209976
+    },
+    {
+      "pose": 34,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 38.990426412102
+    },
+    {
+      "pose": 34,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 38.99042641210214
+    },
+    {
+      "pose": 34,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 38.990426412099794
+    },
+    {
+      "pose": 35,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 44.07736656705162
+    },
+    {
+      "pose": 35,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 44.07736656705102
+    },
+    {
+      "pose": 35,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 44.07736656705106
+    },
+    {
+      "pose": 35,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 44.07736656705152
+    },
+    {
+      "pose": 35,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 44.077366567051406
+    },
+    {
+      "pose": 35,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 44.07736656705143
+    },
+    {
+      "pose": 36,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 49.33887927168119
+    },
+    {
+      "pose": 36,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 49.338879271682345
+    },
+    {
+      "pose": 36,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 49.33887927168208
+    },
+    {
+      "pose": 36,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 49.33887927168085
+    },
+    {
+      "pose": 36,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 49.3388792716822
+    },
+    {
+      "pose": 36,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 49.33887927168155
+    },
+    {
+      "pose": 37,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 54.65245775082219
+    },
+    {
+      "pose": 37,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 54.65245775082202
+    },
+    {
+      "pose": 37,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 54.65245775082191
+    },
+    {
+      "pose": 37,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 54.65245775082185
+    },
+    {
+      "pose": 37,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 54.65245775082205
+    },
+    {
+      "pose": 37,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 54.652457750822165
+    },
+    {
+      "pose": 38,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 59.96600273580651
+    },
+    {
+      "pose": 38,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 59.96600273580561
+    },
+    {
+      "pose": 38,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 59.96600273580604
+    },
+    {
+      "pose": 38,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 59.96600273580605
+    },
+    {
+      "pose": 38,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 59.96600273580594
+    },
+    {
+      "pose": 38,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 59.96600273580654
+    },
+    {
+      "pose": 39,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 65.27968077400934
+    },
+    {
+      "pose": 39,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 65.27968077401032
+    },
+    {
+      "pose": 39,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 65.2796807740082
+    },
+    {
+      "pose": 39,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 65.27968077400918
+    },
+    {
+      "pose": 39,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 65.2796807740103
+    },
+    {
+      "pose": 39,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 65.2796807740081
+    },
+    {
+      "pose": 40,
+      "bay": "Lower_PivotModule1",
+      "obstacle": "Lower_Module1_MacReference",
+      "intersection_mm3": 70.59328945086293
+    },
+    {
+      "pose": 40,
+      "bay": "Lower_PivotModule2",
+      "obstacle": "Lower_Module2_MacReference",
+      "intersection_mm3": 70.59328945086217
+    },
+    {
+      "pose": 40,
+      "bay": "Lower_PivotModule3",
+      "obstacle": "Lower_Module3_MacReference",
+      "intersection_mm3": 70.59328945086082
+    },
+    {
+      "pose": 40,
+      "bay": "Upper_PivotModule1",
+      "obstacle": "Upper_Module1_MacReference",
+      "intersection_mm3": 70.59328945086286
+    },
+    {
+      "pose": 40,
+      "bay": "Upper_PivotModule2",
+      "obstacle": "Upper_Module2_MacReference",
+      "intersection_mm3": 70.59328945086219
+    },
+    {
+      "pose": 40,
+      "bay": "Upper_PivotModule3",
+      "obstacle": "Upper_Module3_MacReference",
+      "intersection_mm3": 70.59328945086114
+    }
+  ],
+  "physical_fit_validated": false,
+  "reference_button_clearance_validated": false,
+  "note": "The user reports the previous lever short by 1 mm. The unchanged reference predicts preload with the raised nose; confirm complete release physically. Leaf deformation and insertion through the full rack are not qualified."
+}

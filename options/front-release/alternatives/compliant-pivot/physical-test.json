@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-23",
+  "source": "User report in project conversation",
+  "reported_result": "that worked!",
+  "interpretation": "User-reported successful function of the latest 2.25 mm tip-travel compliant-pivot version.",
+  "material_reported": "PLA",
+  "nominal_tip_travel_mm": 2.25,
+  "nose_height_increase_mm": 1.0,
+  "artifact_sha256": {
+    "FlexureCartridge.stl": "de52371837b2b4b55d3f0df7b68dcc47d57a0c45a0ae840dcb2260fd2698baf6",
+    "FlexureAdapter.stl": "899dcab95dade9e1b40152215ef4946f0293f15cb6c4797048f15f63b99e8b5b",
+    "FlexureCartridge-travel2p25-one-unsliced.3mf": "35f7e0f777f0a2f1baec1ae0177dc32345394d6e2f17ca03dcac0e15c7ee0d57"
+  },
+  "not_established": [
+    "cycle life or creep resistance",
+    "measured actuation force",
+    "measured button travel or rest clearance",
+    "installation route used",
+    "performance across all six bays"
+  ],
+  "note": "This later user report supplements the generation-time CAD checks; it is not an independent laboratory qualification."
+}

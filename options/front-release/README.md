@@ -29,3 +29,15 @@ To remove a Mac, release its power lever first, remove its front bezel and slide
 - [Assembly instructions](../../docs/ASSEMBLY.md)
 
 The old job 09 is `jobs/09-RearPortal-unsliced.3mf`. Old jobs 12 and 13 remain the lever and module plates here. Hardware dimensions are modeled, but physical fit and strength remain unverified.
+
+## Two-piece pivot alternative
+
+An optional [two-piece PivotModule](alternatives/two-piece-pivot/README.md) splits the mount into a flat-printed adapter and pivot/stop cheek. It uses the same rear portal, lever and original screws, plus one M3 × 12 countersunk screw and plain M3 nut per Mac. Use the pair instead of the original job 13 module.
+
+## Lever with upward-facing pivot hole
+
+The [hole-up lever](alternatives/hole-up-lever/README.md) moves the finger pad to the same side as the button-contact nose. Its supplied orientation prints the pivot bore vertically. Use its one-lever or three-lever plate instead of job 12; a combined lever-and-two-piece-mount test plate is also provided.
+
+## PLA compliant-pivot prototype
+
+A [new two-part prototype](alternatives/compliant-pivot/README.md) replaces the rotating pivot with a printed leaf and raises the contact nose 1 mm. It uses the same rear cage holes but needs its own adapter/cartridge pair. A [rigid +1 mm nose trial](alternatives/raised-nose-lever/README.md) is also available for comparison. The user reported successful function of the 2.25 mm travel PLA compliant version on 2026-11-23; see its [physical test record](alternatives/compliant-pivot/physical-test.json). Force, fatigue life and the installation route remain unverified. The rigid raised-nose option remains a comparison trial, and the original batch plates have not been replaced.

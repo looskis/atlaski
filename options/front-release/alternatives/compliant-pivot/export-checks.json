@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "plate_objects": {
+    "CompliantPivot-one-fit-trial-unsliced.3mf": 2,
+    "FlexureCartridge-travel2p25-one-unsliced.3mf": 1
+  },
+  "closed_meshes": true,
+  "bed_mm": [
+    270,
+    270
+  ],
+  "original_print_hashes": {
+    "shared/prints/BaseShoe.stl": "a76679cd30fa37a25fa37f4f64bdb6cecab3925bb70483db94a4791105c793f8",
+    "shared/prints/RetainingFrame.stl": "7c5891b68f02f86414d33bda29fd2e07aec115cff58244d187a7545282d2a2bf",
+    "shared/prints/BottomX.stl": "ed6816e783cc5cfd8cc692ed9178667034c387f45ece958ccc7384be73e3f890",
+    "shared/prints/TopX.stl": "83e9e308d7b05d13700360dcdd997cb31322a31908cbfa06fbc1a32f0de6b4c1",
+    "shared/prints/LeftX.stl": "9bb59c92066f1706c6b001ac57f0256087c2c88030aff6c85846fb4050265987",
+    "shared/prints/RightX.stl": "63c96c3390cb46f64d5c47dfef85f1e92ada11b205fa4b2eb80c2858a5f6be1d",
+    "shared/prints/Divider1X.stl": "81f9ebaa397291267127117efb457ec90015f50df450da4ae25f30b3878b6189",
+    "shared/prints/Divider2X.stl": "e9ca86f3f408417fd4ffddcd6a75b1c73eadc0a8b59638ef24251d543ddbdd90",
+    "options/front-release/prints/FrontPanel.stl": "cebb73fb560a1fbd9f705ba3bed3e0cb218de3dd61a4e7e834e484a9de9433f2",
+    "options/front-release/prints/FrontRetainer.stl": "ce4fcc99a68247003adc4238989894fa5833724a27104d36f837c74a503895fb",
+    "options/front-release/prints/RearPortal.stl": "4b0ec4d21e28c14bd6649e7435a286ed73fb63aecb39face439d152978742563",
+    "options/front-release/prints/PowerLever.stl": "13bff50507cd12fb1863ba3053badb26284d36f0f54ee39d671f272526fdf46a",
+    "options/front-release/prints/PivotModule.stl": "08f10aa2f8476b5a62fc0d09b09f8bfedfaa6731513c3cb73a93a5575aff7870",
+    "shared/prints/SwitchLeftX.stl": "e1140d3b0dc0def84a0d869a0eeb37e9f34c1e7dcf42be3ddacc0842a5a6fbf6",
+    "shared/prints/SwitchRightX.stl": "c4d112ee308d29412e1941c388d92a4c753eb1f7befab3b7d02942a02928c1c3",
+    "shared/prints/SwitchBottomX.stl": "1328ca98f71a8fc66902f2e65d5be775c759589a86c35bd6c93114483ba5b12f",
+    "shared/prints/SwitchTopX.stl": "b7b6a945e60435733d77b37290e0fd89ffd9552bce5322a8abbf1750e32cd76c",
+    "shared/prints/SwitchRearPortal.stl": "6eaf468b5eb8f7f4b27ff411937ce742f349712e35f0bd972231ff49d9d3b536",
+    "shared/prints/SwitchRetainer.stl": "0108c30fc231ad648d38f18c7a4ba10fbff6568ed8908a92f24478ce9f1e8420",
+    "shared/prints/SwitchFacade.stl": "a4c0e38169e0308d07f7f366786f013aaa72a602250efa5fd91b88fcd96087dd",
+    "shared/prints/SharedFacade.stl": "f15f658e9c40c7c2d49c8a6773ed140dd8ce514a32ca9cf397abfc6e75261255",
+    "shared/prints/JetReferenceHolder.stl": "ef36aa31b3ddb9c503fab17b7d92d8278034f63103e0f6082456091832b0aa23",
+    "shared/prints/RouterVentedCartridge.stl": "c94476b7a7b8a6f46c83399cb78b98c80ed84aaaaa658a788fbedd86dc9e22a0",
+    "shared/prints/RouterRearCurve.stl": "b22022abbeba8dc90d4273bff5dc923082722804a66bda78ad462a66cb3e1582",
+    "options/rear-release/prints/FrontPanel.stl": "2bf9c57d4991b041fbd7d3536b28553433893751798e0a3f4588daeac3f2955f",
+    "options/rear-release/prints/RearPortal.stl": "7718d19c8d644c32157622291e79619a27c8b93d337e56dd76aff370f880dd1d",
+    "options/rear-release/prints/RearRetainer.stl": "dc459e4448f3b677d09430b0a637aec613a3c1ffb136b7d442f492eca02fdfaf",
+    "options/rear-release/prints/PowerLever.stl": "719e1fbf1a42e5fbeb09c83a6d87d524a044e74ac86e91c596ae974855a1d44b",
+    "options/rear-release/prints/PivotModule.stl": "d7cf83a8ae7ec26a3e143357e6f09f4bc769316480ead445e83608904f9d5c52"
+  }
+}

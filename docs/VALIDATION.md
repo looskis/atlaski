@@ -8,6 +8,10 @@ Release validation checks STL closure, solid validity, print orientation and mas
 
 Earlier recorded checks cover rear-release collision, retainer removal, nut insertion and driver access, and the front-release power-actuator interface. Those checks are evidence about the recorded geometry; they are not a new structural analysis or physical qualification. Baseline JSON records can contain historical relative filenames that now live in the local archive. They are not active build dependencies.
 
+## Reported physical result
+
+On 2026-11-23, the user reported that the PLA compliant-pivot version with 2.25 mm nominal tip travel and a 1 mm raised nose worked. The [physical test record](../options/front-release/alternatives/compliant-pivot/physical-test.json) pins this report to the print artifact hashes. This is evidence of reported successful function, not measured actuation force, release clearance, fatigue life or performance across all six bays. The installation route used was not reported.
+
 ## Still requiring physical verification
 
 - Printer/material behavior at the measured enclosure's 0.10 mm total nominal clearance.

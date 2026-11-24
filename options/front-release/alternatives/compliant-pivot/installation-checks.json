@@ -1,0 +1,184 @@
+{
+  "status": "passed",
+  "path_samples_per_bay": 41,
+  "bays": 6,
+  "exact_intersection_checks": 990,
+  "violations": [],
+  "conditions": [
+    "Mac removed from enclosure; enclosure remains in place",
+    "old module, lever and pivot hardware removed",
+    "two cage attachment screws removed until the new module is seated",
+    "new adapter and cartridge preassembled before approach"
+  ],
+  "path_local_mm": [
+    [
+      35,
+      5.0
+    ],
+    [
+      34,
+      5.0
+    ],
+    [
+      33,
+      5.0
+    ],
+    [
+      32,
+      5.0
+    ],
+    [
+      31,
+      5.0
+    ],
+    [
+      30,
+      5.0
+    ],
+    [
+      29,
+      5.0
+    ],
+    [
+      28,
+      5.0
+    ],
+    [
+      27,
+      5.0
+    ],
+    [
+      26,
+      5.0
+    ],
+    [
+      25,
+      5.0
+    ],
+    [
+      24,
+      5.0
+    ],
+    [
+      23,
+      5.0
+    ],
+    [
+      22,
+      5.0
+    ],
+    [
+      21,
+      5.0
+    ],
+    [
+      20,
+      5.0
+    ],
+    [
+      19,
+      5.0
+    ],
+    [
+      18,
+      5.0
+    ],
+    [
+      17,
+      5.0
+    ],
+    [
+      16,
+      5.0
+    ],
+    [
+      15,
+      5.0
+    ],
+    [
+      14,
+      5.0
+    ],
+    [
+      13,
+      5.0
+    ],
+    [
+      12,
+      5.0
+    ],
+    [
+      11,
+      5.0
+    ],
+    [
+      10,
+      5.0
+    ],
+    [
+      9,
+      5.0
+    ],
+    [
+      8,
+      5.0
+    ],
+    [
+      7,
+      5.0
+    ],
+    [
+      6,
+      5.0
+    ],
+    [
+      5,
+      5.0
+    ],
+    [
+      4,
+      5.0
+    ],
+    [
+      3,
+      5.0
+    ],
+    [
+      2,
+      5.0
+    ],
+    [
+      1,
+      5.0
+    ],
+    [
+      0,
+      5.0
+    ],
+    [
+      0.0,
+      4
+    ],
+    [
+      0.0,
+      3
+    ],
+    [
+      0.0,
+      2
+    ],
+    [
+      0.0,
+      1
+    ],
+    [
+      0.0,
+      0
+    ]
+  ],
+  "cage_driver_access_checked": true,
+  "cage_driver_shaft_diameter_mm": 3.0,
+  "limitation": "Sampled rigid CAD installation route. Physical cable handling and reinstallation of the Mac are not verified.",
+  "travel_revision_validation": "Previous 41-pose-per-bay path preserved by exact solid-subset comparison: only cartridge stop material removed; adapter and joint hardware unchanged. Original path not resampled for this revision.",
+  "travel_revision_proof": "travel-revision-checks.json"
+}

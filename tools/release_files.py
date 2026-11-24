@@ -6,7 +6,7 @@ EXTENSIONS={
  'LICENSES':{'.txt'},
  'docs':{'.md','.png'},
  'shared':{'.md','.stl','.step','.FCStd','.3mf'},
- 'options':{'.md','.json','.png','.stl','.step','.FCStd','.3mf'},
+ 'options':{'.md','.json','.png','.stl','.step','.FCStd','.3mf','.brep','.py'},
  'source':{'.md','.json','.brep'},
  'tools':{'.py','.FCMacro'},
  'validation':{'.json'},

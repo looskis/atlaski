@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "previous_tip_travel_mm": 1.25,
+  "new_tip_travel_mm": 2.25,
+  "only_change": "Material removed from cartridge travel stop",
+  "parts": {
+    "FlexureAdapter": {
+      "added_mm3": 0.0,
+      "removed_mm3": 0.0,
+      "old_sha256": "5ed244eef5ac3d50d26209856b7265b720541828a7c037d7554c29f6dee32438",
+      "new_sha256": "5ed244eef5ac3d50d26209856b7265b720541828a7c037d7554c29f6dee32438"
+    },
+    "MovingArm": {
+      "added_mm3": 0.0,
+      "removed_mm3": 0.0,
+      "old_sha256": "980e6137920f98fd2f625c751cfd76e391344b4800dbe024fe906f1663d1843c",
+      "new_sha256": "980e6137920f98fd2f625c751cfd76e391344b4800dbe024fe906f1663d1843c"
+    },
+    "Leaf": {
+      "added_mm3": 0.0,
+      "removed_mm3": 0.0,
+      "old_sha256": "85fdebb8af3ebb4472027fb3a9ea8579f2927694a8968d902f892a50bed06324",
+      "new_sha256": "85fdebb8af3ebb4472027fb3a9ea8579f2927694a8968d902f892a50bed06324"
+    },
+    "FlexureCartridge": {
+      "added_mm3": 0.0,
+      "removed_mm3": 8.144272471843246,
+      "old_sha256": "ecf6d26d08fa27b7677342cc4e1c6d37159551ea039f3a27ad00a9432392d1ad",
+      "new_sha256": "fd5a5c207213cc26ae9b8597872b090bfab5bfa1e497f12e26a1aedfeed6bb69"
+    }
+  }
+}
