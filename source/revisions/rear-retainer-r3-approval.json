@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-27",
+  "approved_assembly": "source/revisions/rear-retainer-r3-approved-assembly.brep",
+  "sha256": "9d41747d100a9d8619a43b43edc51cf2d943b7d0ea5acdda0f3d5a9bf9625843",
+  "approval": "User accepted approximately 0.34 mm modeled flex and requested updating the model and print job.",
+  "analysis": "validation/rear-retainer-reinforcement-analysis.json"
+}

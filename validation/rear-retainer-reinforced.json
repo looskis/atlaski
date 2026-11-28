@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "revision": "r3-reinforced-washer-seats",
+  "approved_geometry_difference_mm3": 0.0,
+  "retainer_stl_sha256": "edda5ad042dd322019dfcd3180ae40eb9be527b3a0fd3cf8e22e9596aea689d4",
+  "hardware_per_row": [
+    {
+      "bay": 1,
+      "index": 1,
+      "printed_intersection_mm3": 0.0,
+      "nut_axial_coverage_mm": 2.270000000000067
+    },
+    {
+      "bay": 1,
+      "index": 2,
+      "printed_intersection_mm3": 0.0,
+      "nut_axial_coverage_mm": 2.2700000000000387
+    },
+    {
+      "bay": 2,
+      "index": 1,
+      "printed_intersection_mm3": 0.0,
+      "nut_axial_coverage_mm": 2.2700000000000387
+    },
+    {
+      "bay": 2,
+      "index": 2,
+      "printed_intersection_mm3": 0.0,
+      "nut_axial_coverage_mm": 2.2700000000000387
+    },
+    {
+      "bay": 3,
+      "index": 1,
+      "printed_intersection_mm3": 0.0,
+      "nut_axial_coverage_mm": 2.2700000000000387
+    },
+    {
+      "bay": 3,
+      "index": 2,
+      "printed_intersection_mm3": 0.0,
+      "nut_axial_coverage_mm": 2.2700000000000387
+    }
+  ],
+  "washer_count_full_rack": 12,
+  "print_bounds_mm": [
+    69.0,
+    153.9983625971945,
+    19.99999999999997
+  ],
+  "limitations": "Screw and washer envelopes checked; actual thread engagement strength, print process and driver hand access require physical verification."
+}

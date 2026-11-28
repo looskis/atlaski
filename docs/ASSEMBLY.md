@@ -19,9 +19,9 @@ For removal, remove the pivot hardware and withdraw the loose lever rearward and
 
 Load the rear portal's retainer nuts through the window-facing pocket entries. Fit the continuous front panel. With the rear C-retainer removed, insert the cassette from the rear until the front lip locates it.
 
-Fit the correct rear-release PivotModule to that Mac's RearRetainer using two M3 × 8 screws and its captive nuts. Secure the revised three-finger retainer to the rear portal using its two M3 × 8 screws. Tighten alternately until its fingers hold the enclosure against the front stops. A nominal 0.30 mm gap remains at the relieved portal mounting lands; do not force this gap closed. Check for fore/aft, sideways and vertical movement. Fit the matching rear-release PowerLever and its M3 × 16 pivot screw/two nuts as above.
+Fit the correct rear-release PivotModule to that Mac's RearRetainer using two M3 × 8 screws and its captive nuts. Secure the reinforced three-finger retainer to the rear portal using two M3 × 16 socket-head screws, each with a steel M3 flat washer (7 mm OD × 3.2 mm ID × 0.5 mm). Reuse the existing captive M3 nuts. Tighten alternately until its fingers hold the enclosure against the front stops. A nominal 0.30 mm gap remains at the relieved portal mounting lands; do not force this gap closed. Check for fore/aft, sideways and vertical movement. Fit the matching rear-release PowerLever and its M3 × 16 pivot screw/two nuts as above.
 
-For removal, release and withdraw the power lever first. Remove only that Mac's two retainer screws. Its pivot module stays with the retainer. The checked rigid-body sequence pulls the retainer about 80 mm back to clear the rear posts, then moves it sideways off the cable bundle. Withdraw the cassette rearward. Do not disturb the neighbouring retainers.
+For removal, release and withdraw the power lever first. Remove only that Mac's two retainer screws and washers. Its pivot module stays with the retainer. The checked rigid-body sequence pulls the retainer about 80 mm back to clear the rear posts, then moves it sideways off the cable bundle. Withdraw the cassette rearward. Do not disturb the neighbouring retainers.
 
 ## Network devices
 

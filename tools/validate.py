@@ -23,6 +23,13 @@ fit=read('validation/rear-retainer-tight-fit.json')
 assert fit['status']=='passed' and fit['retainer_stl_sha256']==revision['revised_sha256']
 assert {(r['row'],r['bay']) for r in fit['service'] if r['status']=='clear'}=={(row,bay) for row in ['Lower','Upper'] for bay in [1,2,3]}
 assert len(parts)==29
+reinforced=read('validation/rear-retainer-reinforced.json')
+approval=read('source/revisions/rear-retainer-r3-approval.json')
+assert reinforced['status']=='passed' and reinforced['retainer_stl_sha256']==revision['revised_sha256']
+assert reinforced['approved_geometry_difference_mm3']<1e-5
+assert reinforced['washer_count_full_rack']==12 and len(reinforced['hardware_per_row'])==6
+assert sha(ROOT/approval['approved_assembly'])==approval['sha256']
+report['reinforced_retainer']=reinforced
 for p in parts:
  m=Mesh.Mesh(str(ROOT/p['stl']));q=shape(p['master']);b=m.BoundBox
  expected=revision['revised_sha256'] if p['id']==revision['part_id'] else baseline[p['stl']]['sha256']

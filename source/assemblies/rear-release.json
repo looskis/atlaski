@@ -1478,6 +1478,18 @@
     "geometry": "source/geometry/rear-RearGateScrew1_1.brep"
   },
   {
+    "name": "RearGateWasher1_1",
+    "group": "RearGateHardware",
+    "color": [
+      0.65,
+      0.67,
+      0.7
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/rear-RearGateWasher1_1.brep"
+  },
+  {
     "name": "RearGateNut1_1",
     "group": "RearGateHardware",
     "color": [
@@ -1500,6 +1512,18 @@
     "printed": false,
     "visible": true,
     "geometry": "source/geometry/rear-RearGateScrew1_2.brep"
+  },
+  {
+    "name": "RearGateWasher1_2",
+    "group": "RearGateHardware",
+    "color": [
+      0.65,
+      0.67,
+      0.7
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/rear-RearGateWasher1_2.brep"
   },
   {
     "name": "RearGateNut1_2",
@@ -1528,8 +1552,8 @@
     "placement": {
       "translation": [
         20.5,
-        147.00000000000006,
-        47.287499999999994
+        151.0000000000001,
+        45.7875
       ],
       "quaternion": [
         -0.7071067811865476,
@@ -1700,6 +1724,18 @@
     "geometry": "source/geometry/rear-RearGateScrew2_1.brep"
   },
   {
+    "name": "RearGateWasher2_1",
+    "group": "RearGateHardware",
+    "color": [
+      0.65,
+      0.67,
+      0.7
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/rear-RearGateWasher2_1.brep"
+  },
+  {
     "name": "RearGateNut2_1",
     "group": "RearGateHardware",
     "color": [
@@ -1722,6 +1758,18 @@
     "printed": false,
     "visible": true,
     "geometry": "source/geometry/rear-RearGateScrew2_2.brep"
+  },
+  {
+    "name": "RearGateWasher2_2",
+    "group": "RearGateHardware",
+    "color": [
+      0.65,
+      0.67,
+      0.7
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/rear-RearGateWasher2_2.brep"
   },
   {
     "name": "RearGateNut2_2",
@@ -1750,8 +1798,8 @@
     "placement": {
       "translation": [
         90.5,
-        147.00000000000006,
-        47.287499999999994
+        151.0000000000001,
+        45.7875
       ],
       "quaternion": [
         -0.7071067811865476,
@@ -1922,6 +1970,18 @@
     "geometry": "source/geometry/rear-RearGateScrew3_1.brep"
   },
   {
+    "name": "RearGateWasher3_1",
+    "group": "RearGateHardware",
+    "color": [
+      0.65,
+      0.67,
+      0.7
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/rear-RearGateWasher3_1.brep"
+  },
+  {
     "name": "RearGateNut3_1",
     "group": "RearGateHardware",
     "color": [
@@ -1944,6 +2004,18 @@
     "printed": false,
     "visible": true,
     "geometry": "source/geometry/rear-RearGateScrew3_2.brep"
+  },
+  {
+    "name": "RearGateWasher3_2",
+    "group": "RearGateHardware",
+    "color": [
+      0.65,
+      0.67,
+      0.7
+    ],
+    "printed": false,
+    "visible": true,
+    "geometry": "source/geometry/rear-RearGateWasher3_2.brep"
   },
   {
     "name": "RearGateNut3_2",
@@ -1972,8 +2044,8 @@
     "placement": {
       "translation": [
         160.5,
-        147.00000000000006,
-        47.287499999999994
+        151.0000000000001,
+        45.7875
       ],
       "quaternion": [
         -0.7071067811865476,

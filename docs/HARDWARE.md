@@ -1,6 +1,6 @@
 # Hardware and cut list
 
-Quantities below are for the six-Mac build. Both release options use the same Mac hardware totals; the retainer screws move from the front bezels to the rear C-retainers.
+Quantities below are for the six-Mac build. Structural and enclosure hardware is shared. The reinforced rear-release retainers use longer socket-head screws and washers; choose the option-specific retainer row below.
 
 ## Macs
 
@@ -9,13 +9,17 @@ Quantities below are for the six-Mac build. Both release options use the same Ma
 | M3 × 12 countersunk | 48 | Cage structural joints |
 | M3 × 16 countersunk | 16 | Cage structural joints |
 | M3 × 30 countersunk | 24 | Four enclosure screws per Mac |
-| M3 × 8 countersunk | 12 | Two bezel/retainer screws per Mac |
+| M3 × 8 countersunk | 12, front release only | Two bezel screws per Mac |
+| M3 × 16 socket cap | 12, rear release only | Two reinforced-retainer screws per Mac |
+| M3 steel flat washers, 7 mm OD × 3.2 mm ID × 0.5 mm | 12, rear release only | One under each reinforced-retainer screw head |
 | M3 × 8 countersunk | 12 | Two actuator-module screws per Mac |
 | M3 × 16 countersunk | 6 | Moving power-lever pivots |
 | Plain M3 nuts | 124 | Includes two locking nuts at each moving pivot |
 | M5 × 10 rack screws + matching T-nuts | 12 each | Two Mac front panels |
 
-The modeled Mac M3 hardware uses a 5.82 mm head diameter, 5.45 mm nut width across flats and 2.27 mm nut thickness. The countersink angle remains assumed at 90°. Countersunk screw lengths include the head.
+The modeled countersunk Mac M3 hardware uses a 5.82 mm head diameter, 5.45 mm nut width across flats and 2.27 mm nut thickness. The countersink angle remains assumed at 90°. Countersunk screw lengths include the head.
+
+The reinforced rear retainer uses a modeled 5.5 mm diameter × 3 mm high socket head with a 2.5 mm hex socket. Its M3 × 16 length is measured under the head. Reuse the existing captive M3 nuts. These mounting screws are different from the M3 × 16 countersunk power-lever pivots. Check actual washer and screw dimensions against the model.
 
 The moving pivot takes **two ordinary nuts locked against each other**. Keep the lever free to move; do not clamp it to its support. The two screws attaching a pivot module are fixed joints and should hold it firmly. They have a different tightening purpose.
 

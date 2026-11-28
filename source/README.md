@@ -32,6 +32,8 @@ The macro closes its FreeCAD process when finished; use a separate instance with
 
 Historical generators and studies remain in the local archive. They may require their original folder structure and external reference files; they are not dependencies of this portable build.
 
-## Tight-fit rear retainer
+## Reinforced rear retainer
 
-The preserved original retainer solid is `revisions/rear-retainer-r1-original.brep`. Run `tools/rebuild_tight_rear_retainer.py` with FreeCAD Python to reproduce the three-finger screw-clamped revision and its affected CAD exports, then `tools/create_jobs.py --part RearRetainer` and `tools/check_rear_retainer_fit.py`. The revision record pins the new STL hash without replacing the original print baseline. Run full validation after these steps.
+The original and thin-arm tight-fit masters are preserved in `revisions/`. The approved r3 assembly-space solid is `revisions/rear-retainer-r3-approved-assembly.brep`; its approval record pins its hash. `tools/rebuild_tight_rear_retainer.py` rebuilds the active reinforced master, printable STL/STEP, updated screw/washer references and rear assembly exports from that solid. It normalizes the print pose and updates assembly placements without changing the approved shape.
+
+Then run `tools/create_jobs.py --part RearRetainer`, regenerate native CAD with `ATLASKI_OPTION=rear-release` and the native macro, run `tools/check_rear_retainer_fit.py`, and run full validation. The original print baseline remains unchanged; the revision record explicitly authorizes the changed retainer hash. Do not rerun historical candidate generators against current assemblies without restoring their recorded source revision.

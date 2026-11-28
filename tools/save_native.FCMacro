@@ -5,7 +5,9 @@ ROOT=Path(os.environ['ATLASKI_PROJECT_ROOT']);V=A.Vector
 sys.path.insert(0,str(ROOT/'tools'))
 from cad_runtime import load_entry
 try:
- for opt in ['front-release','rear-release']:
+ selected=os.environ.get('ATLASKI_OPTION')
+ if selected and selected not in ['front-release','rear-release']:raise ValueError('Unknown ATLASKI_OPTION')
+ for opt in ([selected] if selected else ['front-release','rear-release']):
   manifest=json.loads((ROOT/f'options/{opt}/assembly.json').read_text());d=A.newDocument(opt.replace('-','_'));d.Label='Atlaski / '+opt;groups={};vis=[]
   for e in manifest:
    q=load_entry(e);q.translate(V(0,0,e['z_offset_mm']))

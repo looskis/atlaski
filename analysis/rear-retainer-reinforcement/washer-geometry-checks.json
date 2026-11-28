@@ -1,0 +1,26 @@
+{
+  "status": "review candidate only",
+  "collisions": {
+    "Module2_BaseShoe": 0.0,
+    "Module2_RetainingFrame": 0.0,
+    "RearServicePortal": 0.0,
+    "RearLever2": 0.0,
+    "RearPivotModule2": 0.0,
+    "BottomX": 0.0,
+    "TopX": 0.0,
+    "Divider1X": 0.0,
+    "Divider2X": 0.0
+  },
+  "volume_mm3": 32999.07948509633,
+  "boss_OD_mm": 11,
+  "clearance_bore_mm": 3.4,
+  "washer_envelope_mm": [
+    7,
+    3.2,
+    0.5
+  ],
+  "screw_envelope": "M3x16 under-head length; 5.5 mm OD x 3 mm cylindrical head",
+  "original_screw_tip_y_mm": 135.85,
+  "new_screw_tip_y_mm": 135.5,
+  "screw_hardware_requires_supplier_dimension_check": true
+}

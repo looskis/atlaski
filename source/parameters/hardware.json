@@ -8,7 +8,8 @@
     "part_thickness_mm": 3,
     "screw_tip_past_nut_mm": 1.6,
     "screw_tip_into_cage_mm": 1,
-    "tip_clearance": "Blind reliefs in matching v8 TopX and BottomX"
+    "tip_clearance": "Blind reliefs in matching v8 TopX and BottomX",
+    "applies_to": "front-release bezels; rear-release uses rear_retainers below"
   },
   "unchanged_enclosures": {
     "M3x30": 24
@@ -62,5 +63,20 @@
     "M3_plain_nuts": 12,
     "note": "Two screws and captive plain nuts per removable module. Screws tighten fully; this is not the moving pivot."
   },
-  "total_M3_nuts_including_power_levers_and_modules": 124
+  "total_M3_nuts_including_power_levers_and_modules": 124,
+  "rear_retainers": {
+    "M3x16_socket_cap": 12,
+    "M3_flat_washers": 12,
+    "washer_OD_ID_thickness_mm": [
+      7,
+      3.2,
+      0.5
+    ],
+    "M3_plain_nuts_reused": 12,
+    "screw_head_diameter_mm": 5.5,
+    "screw_head_height_mm": 3,
+    "socket_AF_mm": 2.5,
+    "screw_length_reference": "16 mm under head",
+    "note": "r3 reinforced rear retainer; hardware is per six-Mac build. Nut total remains 124."
+  }
 }

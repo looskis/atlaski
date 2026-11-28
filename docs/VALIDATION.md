@@ -25,3 +25,9 @@ The rear-release option remains a prototype. The front-release option is the cur
 ## Tight-fit rear retainer
 
 `tools/check_rear_retainer_fit.py` fails on the original retainer and passes when the three bearing fingers are present. It checks no enclosure interference at the seated position, contact at 0.05 mm rearward displacement, 0.30 mm portal relief, and sampled removal paths for all six bays. See [results](../validation/rear-retainer-tight-fit.json). This is geometric evidence, not a continuous collision sweep or a measurement of clamping force, printed tolerances, lateral holding friction or long-term creep.
+
+## Approved reinforced rear retainer (r3)
+
+The active retainer is the exact washer-supported geometry accepted on 2026-11-27. The user accepted approximately 0.34 mm modeled displacement under the 30 N comparison load. The [analysis record](../validation/rear-retainer-reinforcement-analysis.json) retains the two mesh sizes, idealized support assumptions and limitations. The [approval record](../source/revisions/rear-retainer-r3-approval.json) pins the approved assembly-space solid. Rebuilding normalizes only the print pose; it does not alter that geometry.
+
+The prior thin-arm tight-fit master and record remain in `source/revisions/`. Hardware changes to two M3 × 16 socket-head screws plus two M3 flat washers per retainer; the twelve existing retainer nuts are reused. The [reinforcement check](../validation/rear-retainer-reinforced.json) verifies the approved solid, hardware clearance, nut coverage and print bounds. The removal-path check covers both rows. Simulation acceptance is not a physical print qualification.

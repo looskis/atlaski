@@ -18,9 +18,12 @@
   "module_shift_rearward_mm": 6,
   "stop_height_increase_mm": 0.1720695850643028,
   "cassette_axial_clearance_mm": 0,
-  "rear_gate_screws": "2 M3x8 countersunk and two measured plain M3 nuts per Mac",
-  "retainer_open_side": "right viewed in world X; service path to be checked",
+  "rear_gate_screws": "2 M3x16 socket cap screws; 2 M3 steel washers 7 x 3.2 x 0.5 mm; reuse 2 M3 nuts",
+  "retainer_open_side": "right in world X; sampled removal path must pass after rebuild",
   "active_print_files_changed": true,
   "retainer_portal_relief_mm": 0.3,
-  "retainer_revision": "2026-11-27 screw-clamped three-finger retainer"
+  "retainer_revision": "r3-reinforced-washer-seats",
+  "retainer_arm_depth_mm": 10,
+  "retainer_boss_diameter_mm": 11,
+  "retainer_gusset_leg_mm": 8
 }

@@ -1,24 +1,24 @@
 # Option B — rear release
 
-**Design decision, 2026-11-27:** return to this screw-fastened rear-access arrangement. The separate C-retainer secured by two M3 × 8 screws per Mac is the selected rear-access baseline. The compliant-retainer, integrated-enclosure and retractable-actuator studies in `alternatives/` are shelved. The retainer was subsequently revised for a tight screw-clamped fit; prototype qualification remains unchanged.
+**Active retainer: r3 reinforced, approved 2026-11-27.** The screw-fastened rear-access arrangement remains selected. Each retainer is one printed part with three bearing fingers, nominal 10 mm deep top/bottom arms, triangular braces and washer-bearing screw pads. Use **two M3 × 16 socket-head screws and two steel M3 flat washers (7 × 3.2 × 0.5 mm)** per Mac, reusing the existing captive nuts. The front facade, enclosure, X panels, rear portal and power actuator are unchanged.
 
-**Tight-fit revision, 2026-11-27:** the current [RearRetainer](prints/RearRetainer.stl) has three bearing fingers contacting solid rear faces of the enclosure. The retainer has 0.30 mm relief from the rear portal in the clamped position, so the two M3 × 8 screws draw the enclosure against its front stops instead of bottoming out on the portal. Nominal axial free travel is zero. The enclosure still has 0.8 mm total lateral and 0.4 mm upward sliding clearance; screw preload and contact friction are intended to prevent rattle while fastened. This needs a physical fit/creep check. The front facade, enclosure, portal, actuator and screw locations are unchanged.
+![Approved reinforcement highlighted in orange](images/reinforced-retainer.png)
 
-Use the updated [three-retainer print plate](jobs/03-RearRetainer-x3-unsliced.3mf), twice for six Macs. Only the retainers need reprinting. Tighten the two screws alternately until the enclosure is held firmly; do not force the relieved retainer mounting faces flush against the portal. Check for movement in all directions before duplicating the part. The three fingers are not spring-release latches.
+*Orange highlights added material in the same one-piece print; it is not a separate component or material.*
 
-The [original measurement](../../validation/rear-retainer-clearance-review.json) found 5.44 mm rearward slack caused by rounded enclosure corners missing the old lips. The [new check](../../validation/rear-retainer-tight-fit.json) records contact and sampled service-path checks. Illustrations below predate the new bearing fingers; use the linked current CAD for their geometry.
+The user accepted the modeled 30 N displacement of approximately **0.34 mm**. The prior retainer gave approximately 2.19 mm under the comparison load case. These are homogeneous-solid simulations with idealized supports, not physical load ratings. See the [analysis and assumptions](../../validation/rear-retainer-reinforcement-analysis.json).
 
-![Revised retainer in its seated position](images/tight-fit-assembled.png)
+Use the updated [three-retainer print plate](jobs/03-RearRetainer-x3-unsliced.3mf), twice for six Macs, or the [individual STL](prints/RearRetainer.stl). Only the retainers need reprinting. The supplied print pose places the reinforced rear arm faces on the bed; support beneath the spine, which is raised 4 mm, and inspect the overhangs. See [printing instructions](../../docs/PRINTING.md).
 
-*Seated contact geometry. The portal, actuator and fasteners are hidden for clarity.*
+Three bearing faces contact the enclosure with zero nominal axial free travel. A 0.30 mm relief at the rear portal lets the screws clamp the enclosure against its front stops. Tighten alternately until held firmly; do not force the relieved mounting faces flush against the portal. The 0.8 mm total lateral and 0.4 mm upward sliding clearances remain; screw preload and friction are intended to prevent rattle when fastened. Confirm the actual printed fit.
 
-![Revised retainer, shown 24 mm behind the seated position to expose the three bearing fingers](images/tight-fit-exploded.png)
-
-*Exploded CAD view: the teal retainer is deliberately pulled back 24 mm to show the fingers. This illustrated gap is not the installed fit. Portal, actuator and fasteners are omitted for clarity.*
+The [original clearance finding](../../validation/rear-retainer-clearance-review.json) records the old 5.44 mm rearward slack. The [current checks](../../validation/rear-retainer-tight-fit.json) cover seated contact and sampled removal in all six bays. The compliant-retainer, integrated-enclosure and retractable-actuator studies in `alternatives/` remain shelved.
 
 **Alternative prototype.** This variant replaces both Mac panels and uses its own matched power lever and pivot module. It reuses the shared enclosure and X panels.
 
 ![Front and rear](images/front-rear.png)
+
+*Overall layout illustration predates the reinforced retainer and its washer hardware; use current CAD for those details.*
 
 | Part | Six-Mac quantity |
 |---|---:|
@@ -28,11 +28,11 @@ The [original measurement](../../validation/rear-retainer-clearance-review.json)
 | PowerLever | 6 |
 | PivotModule | 6 |
 
-The front is one continuous 7 mm panel with integrated retaining lips. Each Mac has a separate rear C-retainer held by two M3 × 8 screws. The actuator module mounts on that retainer. The body is carried by the existing cage; the front lip and rear retainer prevent fore/aft escape.
+The front is one continuous 7 mm panel with integrated retaining lips. Each Mac has a separate rear C-retainer held by two M3 × 16 socket-head screws with flat washers. The actuator module mounts on that retainer. The body is carried by the existing cage; the front lip and rear retainer prevent fore/aft escape.
 
 ![One Mac removed](images/service.png)
 
-Service: release the small power lever, remove the two retainer screws, move that retainer rearward clear of the frame and sideways off the cables, then withdraw the Mac backward. CAD checks cover all six bays with neighbouring Macs present. Allow rear working room and cable slack; live cables and hand clearance are not validated.
+Service: release the small power lever, remove the two retainer screws and washers, move that retainer rearward clear of the frame and sideways off the cables, then withdraw the Mac backward. CAD checks cover all six bays with neighbouring Macs present. Allow rear working room and cable slack; live cables and hand clearance are not validated.
 
 **Do not use the front-release rear portal, lever or module here.** The portal currently being printed is for front release, not this variant.
 

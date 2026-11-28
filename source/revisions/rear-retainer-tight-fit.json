@@ -1,13 +1,27 @@
 {
   "date": "2026-11-27",
+  "revision": "r3-reinforced-washer-seats",
   "part_id": "rear-RearRetainer",
   "stl": "options/rear-release/prints/RearRetainer.stl",
   "original_sha256": "dc459e4448f3b677d09430b0a637aec613a3c1ffb136b7d442f492eca02fdfaf",
-  "revised_sha256": "b0fbf5c6078c0051b957b87d935e80af3001dfb5a168ac34995ed9daeacbe8b9",
+  "revised_sha256": "edda5ad042dd322019dfcd3180ae40eb9be527b3a0fd3cf8e22e9596aea689d4",
   "original_master": "source/revisions/rear-retainer-r1-original.brep",
-  "reason": "User requested a tight screw-retained enclosure fit.",
+  "previous_revision": "source/revisions/rear-retainer-r2-tight-fit.json",
+  "approved_assembly": "source/revisions/rear-retainer-r3-approved-assembly.brep",
+  "approved_assembly_sha256": "9d41747d100a9d8619a43b43edc51cf2d943b7d0ea5acdda0f3d5a9bf9625843",
+  "reason": "User accepted approximately 0.34 mm modeled flex and requested updating the model and print job.",
   "bearing_fingers": 3,
   "nominal_axial_clearance_mm": 0,
   "portal_axial_relief_mm": 0.3,
-  "limitations": "CAD fit only. Clamp preload, friction, printed tolerances and strength require physical testing."
+  "nominal_arm_depth_mm": 10,
+  "gusset_leg_mm": 8,
+  "screw_boss_diameter_mm": 11,
+  "hardware_per_retainer": "2 M3x16 socket cap screws; 2 M3 steel washers 7 x 3.2 x 0.5 mm; reuse 2 M3 nuts",
+  "print_dimensions_mm": [
+    69.0,
+    153.9983625971514,
+    20.000000000000085
+  ],
+  "analysis_record": "validation/rear-retainer-reinforcement-analysis.json",
+  "limitations": "0.34 mm is a modeled 30 N load-case displacement for a homogeneous E=2000 MPa solid with rigid washer supports; not a printed load rating."
 }

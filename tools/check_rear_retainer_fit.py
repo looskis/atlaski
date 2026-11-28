@@ -51,7 +51,7 @@ for row in ('Lower', 'Upper'):
     for bay in (1, 2, 3):
         prefix = row+'_'
         carried = {prefix+n for n in (f'RearGate{bay}', f'RearPivotModule{bay}', f'ModuleScrew1{bay}', f'ModuleScrew2{bay}', f'ModuleNut1{bay}', f'ModuleNut2{bay}')}
-        removed = {prefix+n for n in (f'RearLever{bay}', f'PivotScrew{bay}', f'PivotNut{bay}', f'PivotLockNut{bay}', f'RearGateScrew{bay}_1', f'RearGateScrew{bay}_2')}
+        removed = {prefix+n for n in (f'RearLever{bay}', f'PivotScrew{bay}', f'PivotNut{bay}', f'PivotLockNut{bay}', f'RearGateScrew{bay}_1', f'RearGateScrew{bay}_2', f'RearGateWasher{bay}_1', f'RearGateWasher{bay}_2')}
         fixed = {n:s for n,s in shapes.items() if n not in carried|removed}
         retainer = Part.makeCompound([shapes[n] for n in carried])
         rear_positions = [(0, y, 0) for y in (0, .25, .5, 1, 2, 5, *range(10,81,5))]
@@ -67,7 +67,7 @@ for row in ('Lower', 'Upper'):
 report = dict(status='passed', units='mm', fit=results, portal_relief_mm=.30,
     retainer_stl_sha256=hashlib.sha256((ROOT/'options/rear-release/prints/RearRetainer.stl').read_bytes()).hexdigest(),
     service=service, service_method='Sampled B-rep intersections; not a continuous sweep.',
-    sequence='Remove lever/pivot and two retainer screws; retainer plus pivot module back 80, sideways 80; enclosure back 300.',
+    sequence='Remove lever/pivot, two retainer screws and washers; retainer plus pivot module back 80, sideways 80; enclosure back 300.',
     limitations=['No physical preload, friction or strength measurement.', 'No live cables or hand-access model.',
     'Lateral 0.8 total and upward 0.4 sliding clearances remain; screw preload is intended to prevent movement when fastened.'])
 (ROOT/'validation/rear-retainer-tight-fit.json').write_text(json.dumps(report, indent=2)+'\n')

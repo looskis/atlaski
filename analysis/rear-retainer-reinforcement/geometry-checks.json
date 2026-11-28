@@ -1,0 +1,23 @@
+{
+  "status": "review candidate only; production geometry unchanged",
+  "added_rear_depth_mm": 7,
+  "rear_arm_total_depth_mm": 10,
+  "extra_over_original_spine_mm": 4,
+  "access_well_diameter_mm": 7.4,
+  "gusset_leg_mm": 8,
+  "original_volume_mm3": 20528.083266654707,
+  "candidate_volume_mm3": 32348.053118667594,
+  "collisions": {
+    "Module2_BaseShoe": 0.0,
+    "Module2_RetainingFrame": 0.0,
+    "RearServicePortal": 0.0,
+    "RearLever2": 0.0,
+    "RearPivotModule2": 0.0,
+    "BottomX": 0.0,
+    "TopX": 0.0,
+    "Divider1X": 0.0,
+    "Divider2X": 0.0,
+    "RearGateScrew2_1": 0.0,
+    "RearGateScrew2_2": 0.0
+  }
+}

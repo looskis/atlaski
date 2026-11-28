@@ -242,9 +242,9 @@
       "stl": "options/rear-release/prints/RearRetainer.stl",
       "master": "source/print-masters/rear-RearRetainer.brep",
       "quantity_six_macs": 6,
-      "orientation": "rear spine face down; support thinner arms",
-      "sha256": "b0fbf5c6078c0051b957b87d935e80af3001dfb5a168ac34995ed9daeacbe8b9",
-      "source_record": "Rear-service prototype / screw-clamped tight-fit revision 2026-11-27"
+      "orientation": "reinforced rear arms face down; support raised spine and overhangs",
+      "sha256": "edda5ad042dd322019dfcd3180ae40eb9be527b3a0fd3cf8e22e9596aea689d4",
+      "source_record": "Rear-service reinforced retainer r3 / accepted 2026-11-27"
     },
     {
       "id": "rear-PowerLever",
@@ -389,7 +389,7 @@
         "RearRetainer",
         "RearRetainer"
       ],
-      "sha256": "361985f2f6b30b3eedc1baf4993c48801e8429ce33afbe114883cb56a812e1fb",
+      "sha256": "2c7e67f41d3a77de9ad68cae2d55ddb94d48377fc23359d3852a26bb708bc863",
       "sliced": false,
       "preserved_original_geometry": false
     },

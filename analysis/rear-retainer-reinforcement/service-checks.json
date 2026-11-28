@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "units": "mm",
+  "fit": [
+    {
+      "bay": 1,
+      "seated_intersection_mm3": 0.0,
+      "rearward_005mm_intersection_mm3": 9.127487353131489
+    },
+    {
+      "bay": 2,
+      "seated_intersection_mm3": 0.0,
+      "rearward_005mm_intersection_mm3": 9.127487353131505
+    },
+    {
+      "bay": 3,
+      "seated_intersection_mm3": 0.0,
+      "rearward_005mm_intersection_mm3": 9.127487353131496
+    }
+  ],
+  "portal_relief_mm": 0.3,
+  "candidate_step_sha256": "33776d6378adfaee4365aaaed49bdf332cd67086f73ae4e7592fcb672242345c",
+  "service": [
+    {
+      "row": "Lower",
+      "bay": 1,
+      "sampled_positions": 71,
+      "status": "clear"
+    },
+    {
+      "row": "Lower",
+      "bay": 2,
+      "sampled_positions": 71,
+      "status": "clear"
+    },
+    {
+      "row": "Lower",
+      "bay": 3,
+      "sampled_positions": 71,
+      "status": "clear"
+    },
+    {
+      "row": "Upper",
+      "bay": 1,
+      "sampled_positions": 71,
+      "status": "clear"
+    },
+    {
+      "row": "Upper",
+      "bay": 2,
+      "sampled_positions": 71,
+      "status": "clear"
+    },
+    {
+      "row": "Upper",
+      "bay": 3,
+      "sampled_positions": 71,
+      "status": "clear"
+    }
+  ],
+  "service_method": "Sampled B-rep intersections; not a continuous sweep.",
+  "sequence": "Remove lever/pivot and two retainer screws; retainer plus pivot module back 80, sideways 80; enclosure back 300.",
+  "limitations": [
+    "No physical preload, friction or strength measurement.",
+    "No live cables or hand-access model.",
+    "Lateral 0.8 total and upward 0.4 sliding clearances remain; screw preload is intended to prevent movement when fastened."
+  ]
+}

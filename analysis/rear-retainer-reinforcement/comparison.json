@@ -1,0 +1,270 @@
+{
+  "status": "review candidates only; active CAD and print jobs unchanged",
+  "base_commit": "f4444c0c3a545b0351ceeaf1ea0388288b6a1cf2",
+  "recommendation": "Washer-supported reinforced retainer, followed by final fillets, print preparation and physical fit/load test.",
+  "geometry": {
+    "arm_depth_nominal_before_mm": 3,
+    "arm_depth_nominal_after_mm": 10,
+    "added_depth_past_existing_spine_mm": 4,
+    "gusset_leg_mm": 8,
+    "screw_boss_diameter_mm": 11,
+    "mounting_positions": "unchanged"
+  },
+  "hardware": {
+    "screws": "Two M3x16 socket-head screws per retainer replace its M3x8 countersunk screws",
+    "washers": "Two steel M3 flat washers per retainer: 3.2 mm ID, 7 mm OD, 0.5 mm thick",
+    "nuts": "Reuse original captive M3 nuts",
+    "new_screw_tip_y_mm": 135.5,
+    "old_screw_tip_y_mm": 135.85
+  },
+  "assumptions": "Same force split, E=2000 MPa, Poisson=0.35 and linear solid material as the prior screening. Original uses rigid countersink supports plus portal contact. Washer version fixes nodes within the washer footprint; actual washer and bolt flexibility/preload are not modeled.",
+  "baseline": {
+    "part": "RearGate2",
+    "mesh_mm": 2,
+    "case": "distributed_contact_1_00",
+    "scale": 1.0,
+    "active_contact_nodes": 1,
+    "nodes": 48714,
+    "elements": 27158,
+    "min_scaled_jacobian": 0.38412522849578157,
+    "load_N": [
+      0.0,
+      30.000000000000004,
+      0.0
+    ],
+    "reaction_N": [
+      -2.9549999913780506e-05,
+      -29.999962016000055,
+      -3.580800001526382e-05
+    ],
+    "load_patches": [
+      {
+        "patch": 0,
+        "area": 46.75,
+        "force_N": 10.0
+      },
+      {
+        "patch": 1,
+        "area": 41.797075748482875,
+        "force_N": 10.0
+      },
+      {
+        "patch": 2,
+        "area": 40.826450892857196,
+        "force_N": 10.0
+      }
+    ],
+    "max_displacement_mm": 2.1852038485631935,
+    "max_displacement_at_mm": [
+      159.0,
+      131.0,
+      162.28750000000002
+    ],
+    "max_von_mises_MPa": 27.983533684533125,
+    "p99_von_mises_MPa": 10.352981810655226,
+    "max_principal_MPa": 28.733731080103283,
+    "min_principal_MPa": -44.340878080407236,
+    "max_layer_normal_tension_MPa": 15.8719,
+    "material_E_MPa": 2000.0,
+    "poisson": 0.35
+  },
+  "candidates": {
+    "same_screws": {
+      "part": "RearGate2",
+      "mesh_mm": 2,
+      "case": "distributed",
+      "scale": 1.0,
+      "active_contact_nodes": 0,
+      "nodes": 62057,
+      "elements": 35448,
+      "min_scaled_jacobian": 0.1033514823141126,
+      "load_N": [
+        0.0,
+        29.99999999999999,
+        0.0
+      ],
+      "reaction_N": [
+        6.059999993174303e-06,
+        -29.999981881999968,
+        1.5063000041837249e-05
+      ],
+      "load_patches": [
+        {
+          "patch": 0,
+          "area": 46.75000000000006,
+          "force_N": 10.0
+        },
+        {
+          "patch": 1,
+          "area": 41.797075748482854,
+          "force_N": 10.0
+        },
+        {
+          "patch": 2,
+          "area": 40.82645089285715,
+          "force_N": 10.0
+        }
+      ],
+      "max_displacement_mm": 0.48035005974638956,
+      "max_displacement_at_mm": [
+        159.0,
+        131.0,
+        162.2875
+      ],
+      "max_von_mises_MPa": 24.648223322974008,
+      "p99_von_mises_MPa": 7.281158408392335,
+      "max_principal_MPa": 24.68024718716081,
+      "min_principal_MPa": -40.24176947229771,
+      "max_layer_normal_tension_MPa": 17.6706,
+      "material_E_MPa": 2000.0,
+      "poisson": 0.35,
+      "minimum_remaining_portal_gap_mm": 0.119615,
+      "mesh_displacement_change_percent": 1.0965978339002749,
+      "predicted_10N_displacement_mm": 0.16011668658212985,
+      "deflection_reduction_percent": 78.01806636656679
+    },
+    "washer_seats": {
+      "part": "RearGate2",
+      "mesh_mm": 2,
+      "case": "distributed",
+      "scale": 1.0,
+      "active_contact_nodes": 0,
+      "nodes": 68668,
+      "elements": 39731,
+      "min_scaled_jacobian": 0.27244590950574155,
+      "load_N": [
+        0.0,
+        30.0,
+        0.0
+      ],
+      "reaction_N": [
+        1.1687130002997759e-05,
+        -30.000009566000003,
+        -6.243000005595745e-06
+      ],
+      "load_patches": [
+        {
+          "patch": 0,
+          "area": 46.75000000000006,
+          "force_N": 10.0
+        },
+        {
+          "patch": 1,
+          "area": 40.82645089285715,
+          "force_N": 10.0
+        },
+        {
+          "patch": 2,
+          "area": 40.8264508928571,
+          "force_N": 10.0
+        }
+      ],
+      "max_displacement_mm": 0.34113893698175235,
+      "max_displacement_at_mm": [
+        159.0,
+        131.0,
+        162.2875
+      ],
+      "max_von_mises_MPa": 14.462375987578943,
+      "p99_von_mises_MPa": 3.837187027153874,
+      "max_principal_MPa": 15.580749796929277,
+      "min_principal_MPa": -26.872880427444453,
+      "max_layer_normal_tension_MPa": 13.8498,
+      "material_E_MPa": 2000.0,
+      "poisson": 0.35,
+      "minimum_remaining_portal_gap_mm": 0.197894,
+      "mesh_displacement_change_percent": 6.764388089204021,
+      "predicted_10N_displacement_mm": 0.11371297899391745,
+      "deflection_reduction_percent": 84.38869045530664
+    }
+  },
+  "service": {
+    "status": "passed",
+    "units": "mm",
+    "fit": [
+      {
+        "bay": 1,
+        "seated_intersection_mm3": 0.0,
+        "rearward_005mm_intersection_mm3": 9.127487353131489
+      },
+      {
+        "bay": 2,
+        "seated_intersection_mm3": 0.0,
+        "rearward_005mm_intersection_mm3": 9.127487353131505
+      },
+      {
+        "bay": 3,
+        "seated_intersection_mm3": 0.0,
+        "rearward_005mm_intersection_mm3": 9.127487353131496
+      }
+    ],
+    "portal_relief_mm": 0.3,
+    "candidate_step_sha256": "33776d6378adfaee4365aaaed49bdf332cd67086f73ae4e7592fcb672242345c",
+    "service": [
+      {
+        "row": "Lower",
+        "bay": 1,
+        "sampled_positions": 71,
+        "status": "clear"
+      },
+      {
+        "row": "Lower",
+        "bay": 2,
+        "sampled_positions": 71,
+        "status": "clear"
+      },
+      {
+        "row": "Lower",
+        "bay": 3,
+        "sampled_positions": 71,
+        "status": "clear"
+      },
+      {
+        "row": "Upper",
+        "bay": 1,
+        "sampled_positions": 71,
+        "status": "clear"
+      },
+      {
+        "row": "Upper",
+        "bay": 2,
+        "sampled_positions": 71,
+        "status": "clear"
+      },
+      {
+        "row": "Upper",
+        "bay": 3,
+        "sampled_positions": 71,
+        "status": "clear"
+      }
+    ],
+    "service_method": "Sampled B-rep intersections; not a continuous sweep.",
+    "sequence": "Remove lever/pivot and two retainer screws; retainer plus pivot module back 80, sideways 80; enclosure back 300.",
+    "limitations": [
+      "No physical preload, friction or strength measurement.",
+      "No live cables or hand-access model.",
+      "Lateral 0.8 total and upward 0.4 sliding clearances remain; screw preload is intended to prevent movement when fastened."
+    ]
+  },
+  "limitations": [
+    "This is a geometry/stiffness comparison, not a printed strength rating.",
+    "Real infill, print direction anisotropy, creep, fastener preload and flexible support parts remain unverified.",
+    "Screw-seat support area differs intentionally between variants; do not attribute the whole improvement to ribs alone.",
+    "Peak nodal stress remains mesh-sensitive.",
+    "Live cable clearances and final slicing/support preparation are not complete."
+  ],
+  "sources": [
+    {
+      "title": "Ribs and gussets design principles (molding-specific proportions are not used here)",
+      "url": "https://www.protolabs.com/resources/design-tips/design-stronger-molded-parts/"
+    },
+    {
+      "title": "M3x16 socket cap screw dimensions",
+      "url": "https://www.accu.co.uk/metric-cap-head-screws/769704-ZS744M3X16"
+    },
+    {
+      "title": "M3 steel washer dimensions",
+      "url": "https://www.tcfixings.co.uk/product/m3-a2-stainless-form-a-flat-washers-din-125a/8168"
+    }
+  ]
+}
