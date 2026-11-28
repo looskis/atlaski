@@ -1,0 +1,42 @@
+{
+  "status": "visual-design-draft-not-for-printing",
+  "parts": {
+    "RetainerDraft": {
+      "valid": true,
+      "solids": 1
+    },
+    "SpringCartridgeDraft": {
+      "valid": true,
+      "solids": 1
+    },
+    "TopKeeperDraft": {
+      "valid": true,
+      "solids": 1
+    },
+    "LowerReceiverDraft": {
+      "valid": true,
+      "solids": 1
+    }
+  },
+  "nominal_leaf_mm": {
+    "length": 25,
+    "width": 12,
+    "thickness": 1.2,
+    "proposed_tip_deflection": 2.3
+  },
+  "limitations": [
+    "Root attachment and fillets provisional",
+    "No full installation/removal sweep",
+    "No fatigue or retention load qualification",
+    "Existing power lever must be released separately",
+    "Lower receiver release requires rearward movement then lift; cassette clearance not verified"
+  ],
+  "static_pair_overlaps_mm3": {
+    "RetainerDraft / SpringCartridgeDraft": 0.0,
+    "RetainerDraft / TopKeeperDraft": 0.0,
+    "RetainerDraft / LowerReceiverDraft": 0.0,
+    "SpringCartridgeDraft / TopKeeperDraft": 0.0,
+    "SpringCartridgeDraft / LowerReceiverDraft": 0.0,
+    "TopKeeperDraft / LowerReceiverDraft": 0.0
+  }
+}

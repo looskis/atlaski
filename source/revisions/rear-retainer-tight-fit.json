@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-27",
+  "part_id": "rear-RearRetainer",
+  "stl": "options/rear-release/prints/RearRetainer.stl",
+  "original_sha256": "dc459e4448f3b677d09430b0a637aec613a3c1ffb136b7d442f492eca02fdfaf",
+  "revised_sha256": "b0fbf5c6078c0051b957b87d935e80af3001dfb5a168ac34995ed9daeacbe8b9",
+  "original_master": "source/revisions/rear-retainer-r1-original.brep",
+  "reason": "User requested a tight screw-retained enclosure fit.",
+  "bearing_fingers": 3,
+  "nominal_axial_clearance_mm": 0,
+  "portal_axial_relief_mm": 0.3,
+  "limitations": "CAD fit only. Clamp preload, friction, printed tolerances and strength require physical testing."
+}

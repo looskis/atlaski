@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-27",
+  "design": "Original screw-fastened rear-release option",
+  "scope": "Canonical center bay, original source solids; no geometry modified",
+  "method": "Translate compound of Module2_BaseShoe and Module2_RetainingFrame against fixed row solids and test exact common volume. Rear contact bracket uses 12 bisections between 5 and 6 mm, with intersection threshold 0.000001 cubic mm.",
+  "rear_retainer_first_contact_bracket_mm": [5.441162109375, 5.44140625],
+  "recorded_design_intent_axial_clearance_mm": 0.15,
+  "lateral_clearance_each_side_mm": 0.4,
+  "lateral_evidence": "Translations of +/-0.39 mm clear both dividers and BottomX; +/-0.41 mm intersect the respective divider.",
+  "vertical_clearance_above_mm": 0.4,
+  "vertical_evidence": "+0.39 mm clears BottomX and TopX; +0.41 mm intersects TopX. -0.02 mm intersects BottomX.",
+  "front_evidence": "-0.02 mm intersects MonolithicFront; nominal pose is at its front stop.",
+  "additional_evidence": "At 0, 3 and 5.441162109375 mm rearward displacement, the enclosure compound has zero intersection with RearLever2, RearPivotModule2 and RearServicePortal. BottomX also clears the sampled rearward displacements through 6 mm.",
+  "conclusion": "The 0.15 mm parameter is not the realized rear restraint clearance. The enclosure's rounded/recessed rear corners do not meet the retainer's forward lip at their bounding-box extrema. Approximate 5.44 mm rearward play exists in the inspected CAD.",
+  "limits": [
+    "Physical fit and printed tolerances not measured",
+    "Device movement inside its enclosure is a separate nominal 0.10 mm total clearance",
+    "No rotational/rocking play measurement",
+    "Actual device reference, connected cables and button contact not used to qualify freedom of movement"
+  ]
+}

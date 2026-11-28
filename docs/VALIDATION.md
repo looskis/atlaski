@@ -2,7 +2,7 @@
 
 `validation/release-checks.json` records the current packaging checks. `validation/baseline/` preserves the earlier design checks; `validation/master-links.json` records the mapping from existing assembly geometry to the consolidated print masters.
 
-The cleanup preserves all 29 selected STL files byte-for-byte, including the current front-release rear portal and power lever. The original 13 shared/front-release 3MF plates are preserved. Five new unsliced rear-release plates arrange the existing rear-release meshes. Both complete assemblies are regenerated from the same solid masters used by their print parts.
+The cleanup originally preserved all 29 selected STL files byte-for-byte. The 2026-11-27 tight-fit rear-retainer revision changes one STL and its three-copy plate; the other 28 STL files, including the current front-release rear portal and power lever, remain preserved. The original baseline is retained and the authorized revision is recorded in `source/revisions/rear-retainer-tight-fit.json`. The original 13 shared/front-release 3MF plates are preserved. Five new unsliced rear-release plates arrange the existing rear-release meshes. Both complete assemblies are regenerated from the same solid masters used by their print parts.
 
 Release validation checks STL closure, solid validity, print orientation and master/mesh surface dimensions and volume; plate geometry and quantities; both complete STEP/native exports; all 57 printed instances per option; documentation links; and known private paths/metadata. Whole-assembly STEP volume tolerance is 0.01%, allowing numerical integration variation in detailed reference-device geometry; printed-solid export tolerance is 0.005%, with individual part dimensions also checked within 0.001 mm. Surface bounds are measured from tessellated faces because the JetKVM reference contains trimmed spline control points outside its physical boundary. Plate volumes are calculated in double precision around their centers to avoid translation-dependent mesh rounding. See the report for actual differences and thresholds.
 
@@ -21,3 +21,7 @@ On 2026-11-23, the user reported that the PLA compliant-pivot version with 2.25 
 - Rear-release service access with real cables and populated neighboring equipment.
 
 The rear-release option remains a prototype. The front-release option is the current printing design, not a claim that a complete six-Mac rack has passed physical testing. Keep the small actuator parts replaceable and test one position before duplicating them.
+
+## Tight-fit rear retainer
+
+`tools/check_rear_retainer_fit.py` fails on the original retainer and passes when the three bearing fingers are present. It checks no enclosure interference at the seated position, contact at 0.05 mm rearward displacement, 0.30 mm portal relief, and sampled removal paths for all six bays. See [results](../validation/rear-retainer-tight-fit.json). This is geometric evidence, not a continuous collision sweep or a measurement of clamping force, printed tolerances, lateral holding friction or long-term creep.

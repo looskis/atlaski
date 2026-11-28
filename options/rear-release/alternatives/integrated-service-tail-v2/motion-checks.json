@@ -1,0 +1,37 @@
+{
+  "status": "passed_sampled_center_bay",
+  "positions_mm": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    8,
+    12,
+    20,
+    30,
+    45,
+    60,
+    90,
+    130,
+    170,
+    220
+  ],
+  "exact_checks": 241,
+  "issues": [],
+  "static": {
+    "body_power_overlap_mm3": 0.0
+  },
+  "conditions": [
+    "Power mechanism moves with the enclosure",
+    "Original center retainer, power-module hardware and actuator replaced",
+    "Latch catch modeled translated 2 mm inward; elastic beam shape not simulated",
+    "Own Mac reference omitted because supplied model disagrees with physically proven raised nose",
+    "Own unchanged BaseShoe and closure hardware travel with assembly; no new relative motion"
+  ],
+  "limits": [
+    "Discrete positions only, not a continuous sweep",
+    "No full six-bay frame/cable/hand check",
+    "No strength, fatigue or printed tolerance qualification"
+  ]
+}

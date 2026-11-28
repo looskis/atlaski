@@ -1,0 +1,29 @@
+{
+  "status": "concept-v2-not-print-ready",
+  "design": "enclosure-mounted controls travel with the Mac",
+  "front_facade_changed": false,
+  "power_rear_extent_mm": 166,
+  "previous_power_rear_extent_mm": 176,
+  "power_tip_travel_target_mm": 2.25,
+  "power_force_measured": false,
+  "latch_deflection_target_mm": 2.0,
+  "latch_leaf_mm": {
+    "length": 35,
+    "thickness": 1.2,
+    "width": 3
+  },
+  "parts": {
+    "EnclosureWithRearTail": {
+      "valid": true,
+      "solids": 1
+    },
+    "RetentionLeaf": {
+      "valid": true,
+      "solids": 1
+    },
+    "PowerCartridge": {
+      "valid": true,
+      "solids": 1
+    }
+  }
+}

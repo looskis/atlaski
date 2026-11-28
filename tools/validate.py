@@ -16,10 +16,17 @@ def mesh_volume(m):
  vv,tt=m.Topology;c=m.BoundBox.Center;vv=[v-c for v in vv]
  return abs(math.fsum(vv[a].dot(vv[b].cross(vv[c]))/6 for a,b,c in tt))
 parts=read('source/parts.json');lookup={(p['group'],p['name']):p for p in parts};baseline=read('validation/baseline/print-file-preservation.json')
+revision=read('source/revisions/rear-retainer-tight-fit.json')
+assert revision['part_id']=='rear-RearRetainer'
+assert revision['original_sha256']==baseline[revision['stl']]['sha256']
+fit=read('validation/rear-retainer-tight-fit.json')
+assert fit['status']=='passed' and fit['retainer_stl_sha256']==revision['revised_sha256']
+assert {(r['row'],r['bay']) for r in fit['service'] if r['status']=='clear'}=={(row,bay) for row in ['Lower','Upper'] for bay in [1,2,3]}
 assert len(parts)==29
 for p in parts:
  m=Mesh.Mesh(str(ROOT/p['stl']));q=shape(p['master']);b=m.BoundBox
- assert sha(ROOT/p['stl'])==p['sha256']==baseline[p['stl']]['sha256'],p['id']+' changed from released print'
+ expected=revision['revised_sha256'] if p['id']==revision['part_id'] else baseline[p['stl']]['sha256']
+ assert sha(ROOT/p['stl'])==p['sha256']==expected,p['id']+' changed without a recorded revision'
  assert q.isValid() and len(q.Solids)==1,p['id']+' solid'
  assert m.isSolid() and m.countComponents()==1,p['id']+' mesh closure'
  assert not m.hasSelfIntersections(),p['id']+' mesh intersection'
@@ -90,7 +97,7 @@ for p in (p for p in release_files() if p.suffix=='.md'):
  for dest in re.findall(r'\]\(([^)]+)\)',p.read_text()):
   if '://' in dest or dest.startswith('#'):continue
   assert (p.parent/dest.split('#')[0]).exists(),str(p)+' missing '+dest
-report['status']='passed';report['checks']=['29 preserved STL hashes','29 single closed meshes without self-intersections','29 printable STEP solids','18 plate hashes, geometry and quantities','both complete native and STEP assemblies','57 printed instances per option','local documentation links','known private path and metadata patterns']
+report['status']='passed';report['checks']=['28 preserved STL hashes and one recorded rear-retainer revision','29 single closed meshes without self-intersections','29 printable STEP solids','18 plate hashes, geometry and quantities','both complete native and STEP assemblies','57 printed instances per option','local documentation links','known private path and metadata patterns']
 report['verified_files']={str(p.relative_to(ROOT)):sha(p) for p in release_files() if p.name!='release-checks.json'}
 (ROOT/'validation/release-checks.json').write_text(json.dumps(report,indent=2)+'\n')
 print('Release validation passed.',flush=True)

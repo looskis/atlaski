@@ -4,6 +4,8 @@ All files are millimetre geometry at 100% scale. The 3MF files are **unsliced pl
 
 Select **one option's** `print-list.json`. It contains shared parts and only that option's matching parts, with full six-Mac quantities. These are total-build quantities, not a claim that previously printed pieces need printing again.
 
+The current enclosure pair is [job 10 — BaseShoe](../shared/jobs/10-BaseShoe-unsliced.3mf) and [job 11 — RetainingFrame](../shared/jobs/11-RetainingFrame-unsliced.3mf). Both use the measured-fit revision; print them together without the old spacer rings.
+
 ## Common orientations
 
 - BaseShoe: base outer face down. RetainingFrame: outer top face down, locating features upward.
@@ -23,3 +25,7 @@ Select **one option's** `print-list.json`. It contains shared parts and only tha
 Check bridge and support behaviour around nut pockets, countersinks and raised features in the slicer. No material, wall count, infill or support profile has been qualified for a load rating. The saved meshes passing checks does not establish a successful print process.
 
 The enclosure target is only **0.10 mm total** clearance against the measured device. Print one matched shoe/frame first. For a power mechanism, test one lever and one module before duplicating. A correctly printed front-release portal can remain fixed while its small actuator parts are revised.
+
+## Rear-release tight-fit retainer revision
+
+The 2026-11-27 [RearRetainer plate](../options/rear-release/jobs/03-RearRetainer-x3-unsliced.3mf) replaces the original loose rear retainer. It contains three copies; print twice for six Macs, but test one retainer first. The facade, enclosure and remaining rear-release parts are unchanged. Preserve the supplied print orientation and support the thinner arms and bearing fingers as needed. Remove support from all three enclosure-contact faces before testing the fit.

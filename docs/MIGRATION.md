@@ -1,6 +1,8 @@
 # Directory cleanup map
 
-The previous workspace is preserved under local `archive/2026-11-22-workspace/`. It is excluded from the share ZIP and Git. This includes old versions, studies, downloaded references, the prior archive, and unrelated private documents. Nothing in the active build depends on that archive.
+The remaining previous workspace is preserved under local `archive/2026-11-22-workspace/`. It is excluded from the share ZIP and Git. This includes old versions, studies, downloaded references, the prior archive, and unrelated private documents. Nothing in the active build depends on that archive.
+
+On 26 November 2026, the old loose-fit enclosure source, print files, fit-workaround parts, and historical assemblies/bundles containing that enclosure were permanently removed from the local archive at the user’s request. The current measured-fit jobs 10 and 11 are unchanged.
 
 | Previous location | Current location |
 |---|---|

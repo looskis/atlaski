@@ -31,3 +31,7 @@ The macro closes its FreeCAD process when finished; use a separate instance with
 `tools/package.py` refuses packaging unless validation passes. It creates a SHA-256 manifest and a ZIP using an explicit allowlist. `verify_release.py` checks an extracted package without requiring FreeCAD.
 
 Historical generators and studies remain in the local archive. They may require their original folder structure and external reference files; they are not dependencies of this portable build.
+
+## Tight-fit rear retainer
+
+The preserved original retainer solid is `revisions/rear-retainer-r1-original.brep`. Run `tools/rebuild_tight_rear_retainer.py` with FreeCAD Python to reproduce the three-finger screw-clamped revision and its affected CAD exports, then `tools/create_jobs.py --part RearRetainer` and `tools/check_rear_retainer_fit.py`. The revision record pins the new STL hash without replacing the original print baseline. Run full validation after these steps.

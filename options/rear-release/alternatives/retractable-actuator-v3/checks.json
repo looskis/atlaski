@@ -1,0 +1,34 @@
+{
+  "status": "review-CAD-not-print-ready",
+  "service_stroke_mm": 8,
+  "front_facade_changed": false,
+  "enclosure_changed": false,
+  "parts": {
+    "RearRetainer": {
+      "valid": true,
+      "solids": 1
+    },
+    "RetentionLeaf": {
+      "valid": true,
+      "solids": 1
+    },
+    "ServiceCarriage": {
+      "valid": true,
+      "solids": 1
+    },
+    "PowerCartridge": {
+      "valid": true,
+      "solids": 1
+    },
+    "RevisedRearPortal": {
+      "valid": true,
+      "solids": 1
+    }
+  },
+  "pending": [
+    "Positive operating/service position lock",
+    "Guide end-cap assembly method",
+    "Root radii and printing orientation",
+    "Physical Mac clearance, cable handling, forces and fatigue"
+  ]
+}

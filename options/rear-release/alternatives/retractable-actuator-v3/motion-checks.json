@@ -1,0 +1,62 @@
+{
+  "status": "passed_sampled_motion",
+  "local_issues": [],
+  "interlock_samples": [
+    {
+      "drop_mm": 0,
+      "overlap_at_2mm_latch_release": 15.0
+    },
+    {
+      "drop_mm": 1,
+      "overlap_at_2mm_latch_release": 15.0
+    },
+    {
+      "drop_mm": 2,
+      "overlap_at_2mm_latch_release": 15.0
+    },
+    {
+      "drop_mm": 3,
+      "overlap_at_2mm_latch_release": 15.0
+    },
+    {
+      "drop_mm": 4,
+      "overlap_at_2mm_latch_release": 15.0
+    },
+    {
+      "drop_mm": 5,
+      "overlap_at_2mm_latch_release": 11.25
+    },
+    {
+      "drop_mm": 6,
+      "overlap_at_2mm_latch_release": 7.5
+    },
+    {
+      "drop_mm": 7,
+      "overlap_at_2mm_latch_release": 3.75
+    },
+    {
+      "drop_mm": 8,
+      "overlap_at_2mm_latch_release": 0.0
+    }
+  ],
+  "rack_exact_checks": 212,
+  "rack_issues": [],
+  "rows": [
+    "Lower center bay",
+    "Upper center bay"
+  ],
+  "samples_per_row": 30,
+  "service_stroke_mm": 8,
+  "retainer_route_mm": {
+    "rearward": 110,
+    "sideways": 60
+  },
+  "limits": [
+    "Discrete rigid-body checks; no continuous sweep or FEA",
+    "Only center bay in each row; adjacent bays modeled as obstacles",
+    "Latch release modeled by rigid 2mm offset, not actual leaf deformation",
+    "Own supplied Mac reference omitted due known physical fit discrepancy",
+    "Cable plugs/slack, fingers, force, creep and fatigue unqualified",
+    "Slide position lock and guide assembly remain design details"
+  ]
+}
