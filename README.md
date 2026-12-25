@@ -1,6 +1,12 @@
-# Atlaski
+<h1>
+  <a name="atlaski"></a>
+  <picture>
+    <source media="(max-width: 640px)" srcset="docs/brand/atlaski-compact.jpg">
+    <img src="docs/brand/atlaski.jpg" width="100%" alt="Atlaski — A rack for six Mac minis.">
+  </picture>
+</h1>
 
-[Project repository](https://github.com/looskis/atlaski) · [Front-release option](options/front-release/README.md) · [Rear-release option](options/rear-release/README.md)
+[**Start here**](#start-here) · [Front-release option](options/front-release/README.md) · [Rear-release option](options/rear-release/README.md) · [Project repository](https://github.com/looskis/atlaski)
 
 A compact 2020-extrusion rack for **six Mac minis**, a **GL.iNet Beryl AX**, **JetKVM** and **Netgear GS308E**. Two Mac rows use 3.5U each; the front-facing router/JetKVM and rear-facing switch share the top 1U.
 
